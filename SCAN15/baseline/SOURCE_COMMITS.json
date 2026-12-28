@@ -10,14 +10,14 @@
   "cain42-rsi-portal": "2321f912272f29eac50a9f6abd40ab710b61396e"
  },
  "repair_commits": {
-  "cain42-rsi-portal": "093cc196478ea04e3d65bc9d9095d2ea6229bf9a",
+  "cain42-rsi-portal": "3e22fd3afa7af6e1abc4d54897b6b65dd9ddca40",
   "cain42-falsework": "f625ac543bb04924dee91f9fe1f84593c3356999",
   "cain42-governed-memory": "0783f632c1d65bcd910b1e58fa9f5b9b4c7b26b5",
   "cain42-proofloop": "6b931edd1444d678c778689efdc45e99203f4fe6",
   "cain42-quorum-audit": "1d372a0740149ff0682e8aeeda7845c40d5b9eeb"
  },
  "audit_status_commits": {
-  "cain-42-agi-rsi-portal": "9cb65414602219967a47b2115aa27d9cfc4e3087",
+  "cain-42-agi-rsi-portal": "76e5029985dd23c44868aa5289c34cc4b41f3557",
   "cain-42-changelogs": "eae51173e4388b754b2878034f23b0c2f5fe13e4",
   "cain-42-external-review-ledger": "296c434abaa35ad55d975d7128876bb7de4ffbba",
   "cain-42-huggingface-space": "98ffa1fe309d4bab9b684fcc2452a2c6aeab8b1d",
@@ -26,7 +26,7 @@
   "cainstudio": "983321453c0ea262c58bce93e6e6e260809746e5"
  },
  "after_scan15_audit": {
-  "cain-42-agi-rsi-portal": "9cb65414602219967a47b2115aa27d9cfc4e3087",
+  "cain-42-agi-rsi-portal": "76e5029985dd23c44868aa5289c34cc4b41f3557",
   "cain-42-changelogs": "eae51173e4388b754b2878034f23b0c2f5fe13e4",
   "cain-42-external-review-ledger": "296c434abaa35ad55d975d7128876bb7de4ffbba",
   "cain42-falsework": "f625ac543bb04924dee91f9fe1f84593c3356999",
@@ -37,7 +37,7 @@
   "cain42-proofloop": "6b931edd1444d678c778689efdc45e99203f4fe6",
   "cain-42-public-evidence": "66cb8d44fe9c64908fbe7b2909a744b3c6828353",
   "cain42-quorum-audit": "1d372a0740149ff0682e8aeeda7845c40d5b9eeb",
-  "cain42-rsi-portal": "093cc196478ea04e3d65bc9d9095d2ea6229bf9a",
+  "cain42-rsi-portal": "3e22fd3afa7af6e1abc4d54897b6b65dd9ddca40",
   "cainstudio": "983321453c0ea262c58bce93e6e6e260809746e5",
   "cain-studio-lab": "fcb825e36abe9939f3e2ee1b985122815355371d"
  },

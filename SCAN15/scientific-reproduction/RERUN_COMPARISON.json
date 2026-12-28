@@ -23,17 +23,17 @@
    },
    "rows.jsonl": {
     "published": 1600,
-    "rerun": 0,
-    "equal_except_timing": 0,
+    "rerun": 797,
+    "equal_except_timing": 797,
     "status": "FAILED",
     "exact_except_timing": false
    },
    "archives.jsonl": {
     "published": 24,
-    "rerun": 12,
-    "equal_except_timing": 12,
-    "status": "FAILED",
-    "exact_except_timing": false
+    "rerun": 24,
+    "equal_except_timing": 24,
+    "status": "BYTE_IDENTICAL",
+    "exact_except_timing": true
    }
   }
  },
