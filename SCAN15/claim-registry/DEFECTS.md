@@ -1,5 +1,5 @@
-# Defects, updated after Scan 15
-The version that was audited is commit 85e35c89aa852e34319bc88c88d7cbddac896732.
+# Defects, updated after Scan 16
+Scan 15 audited commit 85e35c89aa852e34319bc88c88d7cbddac896732. Scan 16 audited the 15 locked commits that followed; its findings are the second table.
 
 CLOSED is used only when the condition in the last column is met.
 
@@ -12,3 +12,29 @@ CLOSED is used only when the condition in the last column is met.
 | **S15-01** the verifiers inside all seven KSR records accept altered files when the hash list is rewritten | CLOSED | 65 of 65 cases as expected | the old verifiers stay weak, they are part of the sealed records | published |
 | **PHASE-3** reproduce the four open studies | INCOMPLETE | published analyses byte-identical 4 of 4; 19 of 19 planned results recomputed with separate code; full re-runs: {'feedback': 'BYTE_IDENTICAL', 'archive': 'UNFINISHED', 'scaling': 'NOT_RUN', 'improver-lines': 'NOT_RUN'} | our code, our tasks, our machine | all four full re-runs are finished and compared |
 | **PHASE-4** open-core and attack tests | PARTIALLY REMEDIATED | suites now 133 of 133 (18+32+31+7+2 = 90 at the locked commits); attack suite 37 of 37 with a working network outside the sandbox; new attacks that got through: 24 before, 11 after repair, of 34 | 11 attacks still work; private components NOT TESTED | the attacks that still work are closed |
+
+## Found by Scan 16 (28 December 2026)
+Verdict QUALIFIED, not a PASS. Every finding below is listed whether or not we could close it.
+
+| Defect | Status | What was done | What is still true |
+|---|---|---|---|
+| **O-1** governed-memory: a denied actor got in with invisible characters (`eve` + U+FE0F, U+FE00, U+034F, U+3164, U+2800) | REPAIRED | names are compared by a skeleton: compatibility forms joined, invisible characters, blanks and marks removed, look-alike letters written as the ASCII letter they imitate, case removed. Each input above has a test | **Our README wrongly called this fixed after Scan 15 while it still worked.** That wording is gone |
+| **O-2** governed-memory: same-alphabet look-alikes (`admın`, `ɑdmin`) | REPAIRED | same skeleton; both have tests | a letter outside the table and outside the Unicode naming rule still gets through. There is a test showing one (`ᴏ`) |
+| **O-4** quorum-audit: one person counted twice, self-approval, rejection evaded | REPAIRED | the same skeleton; two spellings that look alike are one person, so the count can only go down | approvals are still unsigned; who approved is only what the request says |
+| **O-6** proofloop: a command that never ran counted as a reproduced failure | REPAIRED | a `before` run exiting 126 or 127, or whose output says the file or command was not found, is refused | this reads output as text. A program that prints those words is refused too; one that fails silently in another way still passes |
+| **O-8** flight-recorder: unhashed events in front of a chain gave `ok=true` | REPAIRED | events with no hash are refused; old recordings need `--allow-unchained`, and their unhashed events are counted, not checked | nothing is signed. Keep the head elsewhere and pass `--head` |
+| **O-9** falsework crashed on `assert 1 == 1` | FIXED | the code named `ast.LessEq` and `ast.GreaterEq`, which do not exist in Python, so the whole scan ended in a traceback. Those assertions are now reported, with tests | the scanner still misses 7 of 12 fake tests we tried; all are listed in its README |
+| **O-3, O-5, O-7** key shapes; resource not canonicalised; a symlinked directory in a bundle | OPEN | not repaired | described in each tool's README as a limit |
+| **K-1** `verify_all.py` failed after `test_verify_all.py` | FIXED | the test left `record/__pycache__`, which the checker called an unknown item. Caches and hidden files are now skipped. Verified: exit 0 after the test | — |
+| **K-2** the `record/ksr87-scan15` report folder is hashed by no verifier | OPEN, DISCLOSED | not repaired | that folder holds our own analysis, not sealed evidence. An edit to it passes the verifiers. The sealed records are unaffected |
+| **K-3** `--public-key` reports VALID for whatever key the caller supplies | OPEN, BY DESIGN | not repaired | VALID means valid for the key you passed in, not that the key is ours |
+| **D-3** `analyse.py` rewrites `results/analysis.json`, which `SHA256SUMS` lists | OPEN, DISCLOSED | `analyse.py` is frozen in both studies, so we did not change it. Both study READMEs now warn before the command and say how to restore the file | on a different Python or numpy the rewritten file differs and the checksum fails. The evidence is unaffected |
+| **S-1** "signed audit certificates" in the description, repository map and `repositories.json` | FIXED | now "signed external audit attestations" | they are attestations, not certifications |
+| **S-2** the agi-rsi-portal description and two "Superseded" banners named Scan 14 as the latest audit | FIXED | all three now name Scan 16 | — |
+| **S-3** the public-evidence README had no Scan 15 section | FIXED | Scan 15 and Scan 16 sections added | — |
+| **S-4** the external-review-ledger homepage link returned 404 | FIXED | pointed at the live ledger | — |
+| **S-5** "engaged and paid at our request" and "working at our request" disagreed | FIXED | one wording everywhere: "commissioned by us" | we have not established that Grokbot was paid, so we no longer say so. Amanda's review was paid; that is stated where it belongs |
+| **S-6** REQUIREMENTS.md said Grokbot "repeated one study" | FIXED | it re-ran all four open studies with fresh seeds across Scans 14 to 16, on our code and our tasks | this is a controlled re-run, not an independent replication. That count stays **0** |
+
+### Attack suite after these repairs
+Our own 34 attacks: **11 bypassed, 23 held, 3 not tested.** The same count as before the repairs, because the repairs closed attacks the auditor found, not ones in our own suite. **All 11 are now described in the READMEs; before Scan 16, five were not.** The earlier line "PHASE-4: 11 attacks still work" understated the position, because it did not count what Scan 16 found on top. Open-core test suites: 181 passed (was 133).
