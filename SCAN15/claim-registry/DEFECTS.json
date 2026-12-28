@@ -5,11 +5,11 @@
   "evidence": "baseline/ksr87, ksr87/KSR87_BASELINE.json",
   "root_cause": "the portal copied a record sealed during the planned run and never got the finished one",
   "remediation": "complete sealed record added, seed 9502 moved there, strict verifier",
-  "tests": "16 of 16 seeds match their seal; 8 of 8 seeds run again identical except timing; attacks 24 of 24 as expected",
-  "commit": "8118a1f08c375df468f7c35a32ab6393f1d79693",
+  "tests": "16 of 16 seeds match their seal; 16 of 16 seeds run again identical except timing; attacks 24 of 24 as expected",
+  "commit": "093cc196478ea04e3d65bc9d9095d2ea6229bf9a",
   "limits": "record never signed; times from our own clock; engine private",
   "independent": "none",
-  "status": "PARTIALLY REMEDIATED",
+  "status": "CLOSED",
   "closes_when": "published, and all 16 seeds run again"
  },
  {
@@ -18,12 +18,12 @@
   "evidence": "Scan 14, N11",
   "root_cause": "pages were not updated after Scans 12 to 14",
   "remediation": "corrected on 8 repositories, not only the two named",
-  "tests": "search over the front pages of all 795 public repositories",
+  "tests": "Scan 15 found that we had marked this CLOSED too early: two status files still had the old text, and headlines said more than the evidence shows. Corrected after the audit in 15 repositories, the superorganism headline on 29 more front pages",
   "commit": "baseline/SOURCE_COMMITS.json",
-  "limits": "pages below the front page were searched only in the repositories we changed",
+  "limits": "dated pages from before the audit keep their old text; 511 repositories still link to a homepage that is private; Darla Brown's signed record is public on Zenodo, the run output is not",
   "independent": "none",
-  "status": "CLOSED",
-  "closes_when": "published"
+  "status": "PARTIALLY REMEDIATED",
+  "closes_when": "an auditor finds no text that says more than the evidence"
  },
  {
   "id": "D-05",
@@ -53,14 +53,14 @@
  },
  {
   "id": "S15-01",
-  "finding": "found by CAIN: the verifiers inside all seven KSR records accept altered files when the hash list is rewritten",
+  "finding": "the verifiers inside all seven KSR records accept altered files when the hash list is rewritten",
   "evidence": "adversarial-tests/PORTAL_VERIFIER_PROBE.json",
   "root_cause": "they trust the list next to them; the Merkle root does not cover file names",
   "remediation": "record/verify_all.py with pinned lists; sealed files unchanged",
-  "tests": "42 of 42 cases as expected",
-  "commit": "8118a1f08c375df468f7c35a32ab6393f1d79693",
+  "tests": "65 of 65 cases as expected",
+  "commit": "093cc196478ea04e3d65bc9d9095d2ea6229bf9a",
   "limits": "the old verifiers stay weak, they are part of the sealed records",
-  "independent": "none",
+  "independent": "Scan 15 confirmed it and found gaps: extra record folders, changed seal, tamper and results files, special files. Refused since then",
   "status": "CLOSED",
   "closes_when": "published"
  },
@@ -70,10 +70,10 @@
   "evidence": "scientific-reproduction",
   "root_cause": null,
   "remediation": null,
-  "tests": "published analyses byte-identical 4 of 4; 19 of 19 planned results recomputed with separate code; full re-runs: {'feedback': 'UNFINISHED', 'archive': 'NOT_RUN', 'scaling': 'NOT_RUN', 'improver-lines': 'NOT_RUN'}",
+  "tests": "published analyses byte-identical 4 of 4; 19 of 19 planned results recomputed with separate code; full re-runs: {'feedback': 'BYTE_IDENTICAL', 'archive': 'UNFINISHED', 'scaling': 'NOT_RUN', 'improver-lines': 'NOT_RUN'}",
   "commit": "e86220c1a18b469f471a32c7c2b40fe0bd6651ae",
   "limits": "our code, our tasks, our machine",
-  "independent": "Scan 14 repeated one study with new seeds",
+  "independent": "Scan 15 recomputed all four with its own code and repeated two with new seeds. One remark stays open: improver-lines analyse.py rewrites a listed file, and another scipy version changes its last digits. The file is frozen, so work on a copy",
   "status": "INCOMPLETE",
   "closes_when": "all four full re-runs are finished and compared"
  },
@@ -82,16 +82,16 @@
   "finding": "open-core and attack tests",
   "evidence": "open-core, adversarial-tests",
   "root_cause": null,
-  "remediation": "proofloop, governed-memory, quorum-audit repaired; the rest written into their READMEs",
-  "tests": "original suites 66 of 66; attack suite 37 of 37 with a working network outside the sandbox; new attacks that got through: 24 before, 13 after repair, of 34",
+  "remediation": "proofloop, governed-memory, quorum-audit, falsework and flight-recorder repaired; the rest written into their READMEs",
+  "tests": "suites now 133 of 133 (18+32+31+7+2 = 90 at the locked commits); attack suite 37 of 37 with a working network outside the sandbox; new attacks that got through: 24 before, 11 after repair, of 34",
   "commit": {
-   "cain42-falsework": "5dd7cfe94660905fe8cf2579abcda8ce1c88a511",
-   "cain42-governed-memory": "3ad9af7e4af0a351e771fd6a61947e2c6382d556",
-   "cain42-proofloop": "4d5894afa6ebe0c8391d5ef380d918276475aaae",
-   "cain42-quorum-audit": "e4516bc6e0e3b53f310edea2ffbc4ee8c6ce46e6"
+   "cain42-falsework": "f625ac543bb04924dee91f9fe1f84593c3356999",
+   "cain42-governed-memory": "0783f632c1d65bcd910b1e58fa9f5b9b4c7b26b5",
+   "cain42-proofloop": "6b931edd1444d678c778689efdc45e99203f4fe6",
+   "cain42-quorum-audit": "1d372a0740149ff0682e8aeeda7845c40d5b9eeb"
   },
-  "limits": "13 attacks still work; private components NOT TESTED",
-  "independent": "none",
+  "limits": "11 attacks still work; private components NOT TESTED",
+  "independent": "Scan 15: 19 of 24 new attacks worked, 9 of them not disclosed by us. Every gap its report names is repaired, each with a test, except two: bundles and approvals are not signed, and without the new approver register roles are self-declared. Not yet checked again by the auditor",
   "status": "PARTIALLY REMEDIATED",
   "closes_when": "the attacks that still work are closed"
  }

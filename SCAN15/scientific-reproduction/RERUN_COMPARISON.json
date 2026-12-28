@@ -1,27 +1,39 @@
 {
  "feedback": {
-  "status": "UNFINISHED",
+  "status": "BYTE_IDENTICAL",
   "files": {
    "rows.jsonl": {
     "published": 240,
-    "rerun": 62,
-    "equal_except_timing": 62,
-    "status": "FAILED",
-    "exact_except_timing": false
+    "rerun": 240,
+    "equal_except_timing": 240,
+    "status": "BYTE_IDENTICAL",
+    "exact_except_timing": true
    }
   }
  },
  "archive": {
-  "status": "NOT_RUN",
+  "status": "UNFINISHED",
   "files": {
    "improvers.json": {
-    "status": "NOT_RUN"
+    "published": 1,
+    "rerun": 1,
+    "equal_except_timing": 1,
+    "status": "NUMERICALLY_EQUIVALENT",
+    "exact_except_timing": true
    },
    "rows.jsonl": {
-    "status": "NOT_RUN"
+    "published": 1600,
+    "rerun": 0,
+    "equal_except_timing": 0,
+    "status": "FAILED",
+    "exact_except_timing": false
    },
    "archives.jsonl": {
-    "status": "NOT_RUN"
+    "published": 24,
+    "rerun": 12,
+    "equal_except_timing": 12,
+    "status": "FAILED",
+    "exact_except_timing": false
    }
   }
  },

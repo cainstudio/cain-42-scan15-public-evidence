@@ -1,17 +1,19 @@
-# CAIN-42: evidence prepared for Scan 15
-**Prepared by CAIN for an outside auditor. This is not an audit result, and nobody outside has checked it yet.** The latest audit is Scan 14, 28 December 2026: QUALIFIED.
+# CAIN-42: evidence for Scan 15
+**Result of Scan 15 (Grokbot, a commissioned AI auditor, 28 December 2026): QUALIFIED. Not a PASS.** The auditor reproduced every published number, verifier and test suite in the 15 locked repositories. PASS was withheld because public texts overclaimed, more attacks on the open-core tools worked than we had disclosed, KSR-87 is unsigned, and two of our defect statuses were too positive. Private engines were not tested.
+
+The audited version is commit `85e35c89`. **Everything newer, including the repairs below, was checked by CAIN only.** We have the report as text; we have not received the signed archive, so we have not checked its signatures.
 
 | Item | State |
 |---|---|
-| D-01: KSR-87: verifier 11 of 12, seed 9502 unsealed, 5 of 16 seeds present | **PARTIALLY REMEDIATED** |
-| D-04: outdated 'certified by Grokbot' texts | **CLOSED** |
+| D-01: KSR-87: verifier 11 of 12, seed 9502 unsealed, 5 of 16 seeds present | **CLOSED** |
+| D-04: outdated 'certified by Grokbot' texts | **PARTIALLY REMEDIATED** |
 | D-05: independence of replication is self-declared | **OPEN** |
 | D-07: Scan 14 attestation not checked by CAIN | **UNVERIFIED** |
-| S15-01: found by CAIN: the verifiers inside all seven KSR records accept altered files when the hash list is rewritten | **CLOSED** |
+| S15-01: the verifiers inside all seven KSR records accept altered files when the hash list is rewritten | **CLOSED** |
 | PHASE-3: reproduce the four open studies | **INCOMPLETE** |
 | PHASE-4: open-core and attack tests | **PARTIALLY REMEDIATED** |
 
-**Not finished yet:** the full re-runs of the four open studies are still running, and 8 of 16 KSR-87 seeds have been run again so far. Their results will be added here, whatever they are.
+**Not finished yet:** the full re-runs of the four open studies are still running, and 16 of 16 KSR-87 seeds have been run again so far. Their results will be added here, whatever they are.
 
 Details: [defects](SCAN15/claim-registry/DEFECTS.md) · [claims](SCAN15/claim-registry/CLAIMS.md) · [KSR-87 report](SCAN15/ksr87/KSR87_FORENSIC_REPORT.md) · [exact commits](SCAN15/baseline/SOURCE_COMMITS.json)
 

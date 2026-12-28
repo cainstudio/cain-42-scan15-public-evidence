@@ -1,1 +1,5 @@
 2026-12-28T19:34:06Z START feedback: python cycles.py WORK/evidence/scientific-reproduction/feedback/rerun
+2026-12-28T20:13:18Z EXIT 0 feedback: python cycles.py WORK/evidence/scientific-reproduction/feedback/rerun
+2026-12-28T20:13:18Z START archive: python run.py evolve WORK/evidence/scientific-reproduction/archive/rerun
+2026-12-28T20:35:16Z EXIT 0 archive: python run.py evolve WORK/evidence/scientific-reproduction/archive/rerun
+2026-12-28T20:35:16Z START archive: python run.py test WORK/evidence/scientific-reproduction/archive/rerun
