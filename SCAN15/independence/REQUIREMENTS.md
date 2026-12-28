@@ -1,5 +1,5 @@
 # When we will count an independent external replication
-**Current number: 0.** Three signed checks exist: Amanda (paid, ran 165 of our offline verifiers), Darla Brown (signed reproduction of the KSR-81R engine, run output not public) and Grokbot (AI auditor working at our request, repeated one study with new seeds). They do not meet all the points below. Running our code again does not raise it, whoever starts it here.
+**Current number: 0.** Three signed checks exist: Amanda (paid, ran 165 of our offline verifiers), Darla Brown (signed reproduction of the KSR-81R engine, run output not public) and Grokbot (AI auditor commissioned by us; re-ran all four open studies with fresh seeds across Scans 14 to 16, on our code and our tasks). They do not meet all the points below. Running our code again does not raise it, whoever starts it here.
 
 All of these must hold, with a document for each:
 1. **Who:** a person or organisation that CAIN does not control, named, with a way to reach them.
