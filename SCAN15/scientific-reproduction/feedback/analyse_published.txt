@@ -1,0 +1,192 @@
+F1 verified programs against no feedback: mean +1.102 [+0.976, +1.223], median +1.117, 59:1, Holm p=9.48e-11 YES
+F2 verified programs against the same memory with results ignored: mean +0.741 [+0.582, +0.893], median +0.762, 55:5, Holm p=3.94e-09 YES
+F3 the advantage grows (cycles 6-8 against 2-4): mean +0.313 [+0.100, +0.529], median +0.310, 36:24, Holm p=0.0204 YES
+F4 learned strategy against no feedback: mean -0.090 [-0.206, +0.026], median -0.084, 24:36, Holm p=0.16 NOT SHOWN
+F5 verified programs in foreign worlds against no feedback: mean +0.588 [+0.464, +0.712], median +0.504, 53:7, Holm p=3.02e-09 YES
+{
+ "waste % by cycle": {
+  "no feedback": [
+   3.184,
+   3.075,
+   3.153,
+   3.079,
+   3.233,
+   3.153,
+   2.91,
+   2.737
+  ],
+  "programs": [
+   3.192,
+   2.469,
+   2.225,
+   1.922,
+   1.844,
+   1.796,
+   1.699,
+   1.674
+  ],
+  "programs, results ignored": [
+   3.192,
+   2.983,
+   2.805,
+   2.768,
+   2.591,
+   2.569,
+   2.555,
+   2.541
+  ],
+  "strategy": [
+   3.184,
+   3.038,
+   3.182,
+   3.149,
+   3.09,
+   3.226,
+   3.061,
+   3.227
+  ]
+ },
+ "advantage of verified programs by cycle": {
+  "1": {
+   "mean": -0.0081,
+   "low": -0.0308,
+   "high": 0.0066,
+   "median": 0.0,
+   "better": 1,
+   "worse": 1,
+   "p": 0.6547208460185769
+  },
+  "2": {
+   "mean": 0.6055,
+   "low": 0.3273,
+   "high": 0.8767,
+   "median": 0.4699,
+   "better": 41,
+   "worse": 13,
+   "p": 8.783365476729949e-05
+  },
+  "3": {
+   "mean": 0.9289,
+   "low": 0.6568,
+   "high": 1.1883,
+   "median": 1.0846,
+   "better": 45,
+   "worse": 13,
+   "p": 2.908129988895031e-07
+  },
+  "4": {
+   "mean": 1.1576,
+   "low": 0.9132,
+   "high": 1.4025,
+   "median": 1.3002,
+   "better": 51,
+   "worse": 9,
+   "p": 1.7249727524000428e-09
+  },
+  "5": {
+   "mean": 1.3887,
+   "low": 1.1115,
+   "high": 1.6675,
+   "median": 1.455,
+   "better": 55,
+   "worse": 5,
+   "p": 5.191863680927711e-10
+  },
+  "6": {
+   "mean": 1.3571,
+   "low": 1.122,
+   "high": 1.5928,
+   "median": 1.3235,
+   "better": 55,
+   "worse": 5,
+   "p": 1.1276582719676042e-10
+  },
+  "7": {
+   "mean": 1.2109,
+   "low": 0.9866,
+   "high": 1.4404,
+   "median": 1.1551,
+   "better": 56,
+   "worse": 4,
+   "p": 6.920030316998981e-11
+  },
+  "8": {
+   "mean": 1.0627,
+   "low": 0.831,
+   "high": 1.3014,
+   "median": 0.9546,
+   "better": 53,
+   "worse": 6,
+   "p": 5.231967989188721e-10
+  }
+ },
+ "ignored results against no feedback": {
+  "mean": 0.3611,
+  "low": 0.1993,
+  "high": 0.5145,
+  "median": 0.4049,
+  "better": 44,
+  "worse": 16,
+  "p": 8.98912106006078e-05
+ },
+ "strategy in foreign worlds": {
+  "mean": 0.1162,
+  "low": -0.0448,
+  "high": 0.2743,
+  "median": 0.1667,
+  "better": 34,
+  "worse": 26,
+  "p": 0.15970447587177605
+ },
+ "ignored results in foreign worlds": {
+  "mean": 0.3041,
+  "low": 0.1564,
+  "high": 0.4513,
+  "median": 0.3546,
+  "better": 41,
+  "worse": 19,
+  "p": 0.0003184327999382815
+ },
+ "by foreign world, verified programs": {
+  "uniform": {
+   "mean": 1.1092,
+   "low": 0.8837,
+   "high": 1.3411,
+   "median": 1.0124,
+   "better": 55,
+   "worse": 5,
+   "p": 6.871309662948847e-10
+  },
+  "two sizes": {
+   "mean": 0.0674,
+   "low": -0.0119,
+   "high": 0.149,
+   "median": 0.003,
+   "better": 30,
+   "worse": 27,
+   "p": 0.2137112382739167
+  }
+ },
+ "winners that descend from memory, cycles 2-8": {
+  "programs": [
+   406,
+   420
+  ],
+  "programs, results ignored": [
+   382,
+   420
+  ]
+ },
+ "winners that failed verification": [
+  10,
+  480
+ ],
+ "mean advice after seven cycles": {
+  "subtree": 1.27,
+  "point": 1.12,
+  "constant": 0.44,
+  "grow": 0.94,
+  "shrink": 1.01,
+  "cross": 1.22
+ }
+}

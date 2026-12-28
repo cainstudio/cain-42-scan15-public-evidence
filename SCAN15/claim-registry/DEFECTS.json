@@ -1,0 +1,98 @@
+[
+ {
+  "id": "D-01",
+  "finding": "KSR-87: verifier 11 of 12, seed 9502 unsealed, 5 of 16 seeds present",
+  "evidence": "baseline/ksr87, ksr87/KSR87_BASELINE.json",
+  "root_cause": "the portal copied a record sealed during the planned run and never got the finished one",
+  "remediation": "complete sealed record added, seed 9502 moved there, strict verifier",
+  "tests": "16 of 16 seeds match their seal; 8 of 8 seeds run again identical except timing; attacks 24 of 24 as expected",
+  "commit": "8118a1f08c375df468f7c35a32ab6393f1d79693",
+  "limits": "record never signed; times from our own clock; engine private",
+  "independent": "none",
+  "status": "PARTIALLY REMEDIATED",
+  "closes_when": "published, and all 16 seeds run again"
+ },
+ {
+  "id": "D-04",
+  "finding": "outdated 'certified by Grokbot' texts",
+  "evidence": "Scan 14, N11",
+  "root_cause": "pages were not updated after Scans 12 to 14",
+  "remediation": "corrected on 8 repositories, not only the two named",
+  "tests": "search over the front pages of all 795 public repositories",
+  "commit": "baseline/SOURCE_COMMITS.json",
+  "limits": "pages below the front page were searched only in the repositories we changed",
+  "independent": "none",
+  "status": "CLOSED",
+  "closes_when": "published"
+ },
+ {
+  "id": "D-05",
+  "finding": "independence of replication is self-declared",
+  "evidence": "Scan 14, N10",
+  "root_cause": "nobody outside CAIN has repeated a result",
+  "remediation": "requirements written: independence/REQUIREMENTS.md",
+  "tests": "none possible here",
+  "commit": null,
+  "limits": "signed checks: 3 (Amanda, paid; Darla Brown; Grokbot, at our request); independent external replications: 0",
+  "independent": "none",
+  "status": "OPEN",
+  "closes_when": "an outside party meets the requirements"
+ },
+ {
+  "id": "D-07",
+  "finding": "Scan 14 attestation not checked by CAIN",
+  "evidence": "scan14-attestation",
+  "root_cause": "the archive is not on our machine",
+  "remediation": "checker ready, 14 of 14 self-tests",
+  "tests": "signatures of the verdict and of the manifest VALID (2 of 4), 2 not confirmed; 65 entries listed, 5 files matched, 60 not supplied; archive NOT CHECKED",
+  "commit": null,
+  "limits": "needs CAIN42_Scan14_Evidence_Attestation.tar.gz",
+  "independent": "the auditor reports 65/65 and 4/4",
+  "status": "UNVERIFIED",
+  "closes_when": "the archive passes the checker"
+ },
+ {
+  "id": "S15-01",
+  "finding": "found by CAIN: the verifiers inside all seven KSR records accept altered files when the hash list is rewritten",
+  "evidence": "adversarial-tests/PORTAL_VERIFIER_PROBE.json",
+  "root_cause": "they trust the list next to them; the Merkle root does not cover file names",
+  "remediation": "record/verify_all.py with pinned lists; sealed files unchanged",
+  "tests": "42 of 42 cases as expected",
+  "commit": "8118a1f08c375df468f7c35a32ab6393f1d79693",
+  "limits": "the old verifiers stay weak, they are part of the sealed records",
+  "independent": "none",
+  "status": "CLOSED",
+  "closes_when": "published"
+ },
+ {
+  "id": "PHASE-3",
+  "finding": "reproduce the four open studies",
+  "evidence": "scientific-reproduction",
+  "root_cause": null,
+  "remediation": null,
+  "tests": "published analyses byte-identical 4 of 4; 19 of 19 planned results recomputed with separate code; full re-runs: {'feedback': 'UNFINISHED', 'archive': 'NOT_RUN', 'scaling': 'NOT_RUN', 'improver-lines': 'NOT_RUN'}",
+  "commit": "e86220c1a18b469f471a32c7c2b40fe0bd6651ae",
+  "limits": "our code, our tasks, our machine",
+  "independent": "Scan 14 repeated one study with new seeds",
+  "status": "INCOMPLETE",
+  "closes_when": "all four full re-runs are finished and compared"
+ },
+ {
+  "id": "PHASE-4",
+  "finding": "open-core and attack tests",
+  "evidence": "open-core, adversarial-tests",
+  "root_cause": null,
+  "remediation": "proofloop, governed-memory, quorum-audit repaired; the rest written into their READMEs",
+  "tests": "original suites 66 of 66; attack suite 37 of 37 with a working network outside the sandbox; new attacks that got through: 24 before, 13 after repair, of 34",
+  "commit": {
+   "cain42-falsework": "5dd7cfe94660905fe8cf2579abcda8ce1c88a511",
+   "cain42-governed-memory": "3ad9af7e4af0a351e771fd6a61947e2c6382d556",
+   "cain42-proofloop": "4d5894afa6ebe0c8391d5ef380d918276475aaae",
+   "cain42-quorum-audit": "e4516bc6e0e3b53f310edea2ffbc4ee8c6ce46e6"
+  },
+  "limits": "13 attacks still work; private components NOT TESTED",
+  "independent": "none",
+  "status": "PARTIALLY REMEDIATED",
+  "closes_when": "the attacks that still work are closed"
+ }
+]

@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- WORK/run/oc/cain42-falsework/.v/bin/python
+cachedir: .pytest_cache
+rootdir: WORK/run/oc/cain42-falsework
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 7 items
+
+tests/test_analyzer.py::test_detects_tautological_assert PASSED          [ 14%]
+tests/test_analyzer.py::test_detects_empty_test PASSED                   [ 28%]
+tests/test_analyzer.py::test_detects_no_assertion PASSED                 [ 42%]
+tests/test_analyzer.py::test_good_test_has_no_high_findings PASSED       [ 57%]
+tests/test_analyzer.py::test_detects_swallowed_exception PASSED          [ 71%]
+tests/test_cli.py::test_scan_bad_fails PASSED                            [ 85%]
+tests/test_cli.py::test_scan_good_passes PASSED                          [100%]
+
+============================== 7 passed in 0.61s ===============================
+EXIT=0

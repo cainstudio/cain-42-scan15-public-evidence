@@ -1,0 +1,108 @@
+{
+ "as_expected": 14,
+ "total": 14,
+ "cases": [
+  {
+   "case": "untouched",
+   "failed_checks": [],
+   "as_expected": true
+  },
+  {
+   "case": "other archive digest",
+   "failed_checks": [
+    "archive_digest"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "file changed",
+   "failed_checks": [
+    "manifest_entries_match"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "file missing",
+   "failed_checks": [
+    "manifest_entries_match"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "signed text changed",
+   "failed_checks": [
+    "signatures_valid",
+    "manifest_is_signed"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "signature by another key",
+   "failed_checks": [
+    "signatures_valid"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "signature missing",
+   "failed_checks": [
+    "signature_count",
+    "signatures_valid",
+    "no_unexpected_files",
+    "manifest_is_signed"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "key replaced",
+   "failed_checks": [
+    "public_key_fingerprint",
+    "signatures_valid"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "extra file",
+   "failed_checks": [
+    "no_unexpected_files"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "private key inside",
+   "failed_checks": [
+    "no_unexpected_files",
+    "no_private_key"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "same path twice",
+   "failed_checks": [
+    "no_duplicate_paths"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "path leaves the folder",
+   "failed_checks": [
+    "no_path_leaves_the_folder_and_no_links"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "link",
+   "failed_checks": [
+    "no_path_leaves_the_folder_and_no_links"
+   ],
+   "as_expected": true
+  },
+  {
+   "case": "file and manifest both rewritten",
+   "failed_checks": [
+    "manifest_is_signed"
+   ],
+   "as_expected": true
+  }
+ ]
+}

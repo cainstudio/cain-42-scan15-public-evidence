@@ -1,0 +1,38 @@
+{
+ "weibull: random": 0.03563,
+ "weibull: greedy": 0.03128,
+ "weibull: restarts": 0.03759,
+ "weibull: archive": 0.03279,
+ "weibull: archive, final improver": 0.0292,
+ "weibull: archive, randomly changed improver": 0.02877,
+ "weibull: best fit": 0.04242,
+ "weibull: worst fit, old bins first": 0.12967,
+ "uniform: random": 0.03803,
+ "uniform: greedy": 0.03507,
+ "uniform: restarts": 0.03844,
+ "uniform: archive": 0.03131,
+ "uniform: archive, final improver": 0.02861,
+ "uniform: archive, randomly changed improver": 0.03046,
+ "uniform: best fit": 0.04611,
+ "uniform: worst fit, old bins first": 0.14191
+}
+H1 archive against greedy: -0.00151 [-0.00458, +0.00155] Holm p=0.33 47:52 NOT SHOWN
+H2 archive against random search: +0.00284 [+0.00062, +0.00506] Holm p=0.038 60:37 BETTER
+H3 final improver against the first one, fresh tasks: +0.00359 [+0.00117, +0.00602] Holm p=0.016 57:43 BETTER
+H4 the same in another world: +0.00270 [+0.00024, +0.00516] Holm p=0.063 66:34 NOT SHOWN
+  weibull: archive vs greedy: -0.00151 [-0.00458, +0.00155]
+  weibull: archive vs random: +0.00284 [+0.00062, +0.00506]
+  weibull: archive vs restarts: +0.00480 [+0.00259, +0.00702]
+  weibull: archive, final improver vs restarts: +0.00840 [+0.00609, +0.01070]
+  weibull: archive, final improver vs greedy: +0.00208 [-0.00050, +0.00466]
+  weibull: archive, final improver vs archive, randomly changed improver: -0.00043 [-0.00319, +0.00234]
+  weibull: archive vs best fit: +0.00963 [+0.00788, +0.01138]
+  weibull: archive, final improver vs best fit: +0.01322 [+0.01138, +0.01506]
+  uniform: archive vs greedy: +0.00376 [+0.00136, +0.00616]
+  uniform: archive vs random: +0.00671 [+0.00468, +0.00875]
+  uniform: archive vs restarts: +0.00713 [+0.00472, +0.00954]
+  uniform: archive, final improver vs restarts: +0.00983 [+0.00731, +0.01236]
+  uniform: archive, final improver vs greedy: +0.00646 [+0.00369, +0.00923]
+  uniform: archive, final improver vs archive, randomly changed improver: +0.00185 [-0.00036, +0.00406]
+  uniform: archive vs best fit: +0.01479 [+0.01323, +0.01636]
+  uniform: archive, final improver vs best fit: +0.01750 [+0.01573, +0.01926]

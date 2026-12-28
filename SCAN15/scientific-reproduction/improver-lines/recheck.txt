@@ -1,0 +1,6 @@
+decisions checked: 36 wrong: 0
+weibull: generation 3 against start: +0.148 [+0.015, +0.280]
+weibull: generation 3 against random changes: +0.095 [+0.001, +0.190]
+weibull: generation 3 against generation 1: +0.036 [-0.018, +0.090]
+uniform: generation 3 against start: +0.111 [-0.018, +0.241]
+scores calculated again: 48 different: 0

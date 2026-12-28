@@ -1,0 +1,7 @@
+P1 mean +1.4065 median +1.3995 p 1.63e-11 (analysis 1.63e-11) same
+P2 mean +0.3291 median +0.3312 p 1.38e-08 (analysis 1.38e-08) same
+P3 mean -11.3794 median -3.5240 p 1.63e-11 (analysis 1.63e-11) same
+P4 mean +15.9857 median +0.3161 p 0.0575 (analysis 0.0575) same
+P5 mean -0.3186 median -0.2920 p 1.86e-08 (analysis 1.86e-08) same
+P6 mean -0.8947 median -0.9708 p 2.44e-10 (analysis 2.44e-10) same
+planned numbers different: 0; scores repeated 30, different 0; searches repeated 4, different 0

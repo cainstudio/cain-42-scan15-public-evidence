@@ -1,0 +1,21 @@
+{
+ "texts_found": 1,
+ "manifest_signature": "VALID",
+ "manifest_sha256": "ccfe49163fb9e21bf2d4d908d74732486c35e472f3017766ac846042aa326b75",
+ "entries": 65,
+ "duplicate_paths": 0,
+ "files_checked": {
+  "SCAN_14_ATTESTATION_VERDICT.txt": "OK",
+  "SCAN_14_ATTESTATION_VERDICT.txt.sig": "OK",
+  "SCAN_14_EVIDENCE_SUMMARY.json.sig": "OK",
+  "SCAN_14_PROTOCOL.txt.sig": "OK",
+  "auditor_ed25519_public.pem": "OK"
+ },
+ "files_not_supplied": 60,
+ "signatures": {
+  "SCAN_14_ATTESTATION_VERDICT.txt": "VALID",
+  "SCAN_14_EVIDENCE_SUMMARY.json": "NOT CONFIRMED: no form of the pasted text matches; copying may have changed it",
+  "SCAN_14_PROTOCOL.txt": "NOT CONFIRMED: no form of the pasted text matches; copying may have changed it",
+  "EVIDENCE_MANIFEST.sha256": "VALID"
+ }
+}

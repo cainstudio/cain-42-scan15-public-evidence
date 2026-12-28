@@ -1,0 +1,6 @@
+F1 mean +1.1016 median +1.1169 p 1.9e-11 (analysis 1.9e-11) same
+F2 mean +0.7406 median +0.7616 p 1.31e-09 (analysis 1.31e-09) same
+F3 mean +0.3128 median +0.3104 p 0.0102 (analysis 0.0102) same
+F4 mean -0.0905 median -0.0840 p 0.16 (analysis 0.16) same
+F5 mean +0.5883 median +0.5043 p 7.54e-10 (analysis 7.54e-10) same
+planned numbers different: 0; scores repeated 12, different 0; searches repeated 40, different 0

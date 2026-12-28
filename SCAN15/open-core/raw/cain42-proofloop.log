@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- WORK/run/oc/cain42-proofloop/.v/bin/python
+cachedir: .pytest_cache
+rootdir: WORK/run/oc/cain42-proofloop
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 10 items
+
+tests/test_adversarial.py::test_honest_bundle_passes PASSED              [ 10%]
+tests/test_adversarial.py::test_another_command_after_the_fix_proves_nothing PASSED [ 20%]
+tests/test_adversarial.py::test_a_manifest_that_leaves_files_out_is_refused[files0] PASSED [ 30%]
+tests/test_adversarial.py::test_a_manifest_that_leaves_files_out_is_refused[files1] PASSED [ 40%]
+tests/test_adversarial.py::test_a_manifest_that_leaves_files_out_is_refused[files2] PASSED [ 50%]
+tests/test_adversarial.py::test_a_manifest_without_its_own_hash_is_refused PASSED [ 60%]
+tests/test_adversarial.py::test_a_summary_that_tells_another_story_is_refused PASSED [ 70%]
+tests/test_proofloop.py::test_end_to_end_proof PASSED                    [ 80%]
+tests/test_proofloop.py::test_verify_detects_tamper PASSED               [ 90%]
+tests/test_verifier.py::test_independent_verifier PASSED                 [100%]
+
+============================== 10 passed in 5.47s ==============================
+EXIT=0

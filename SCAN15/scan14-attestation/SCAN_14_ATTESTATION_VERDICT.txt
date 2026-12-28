@@ -1,0 +1,94 @@
+CAIN-42 SCAN 14 - SIGNED ATTESTATION VERDICT
+Date: 2026-12-28 (census 17:41Z = 09:41 PST; tests 09:43-09:52 PST). Auditor: Grok Bot, independent third-party forensic
+auditor (read-only), machine grok-bot-vm-483018192. Commissioned by the CAIN-42 owner (disclosed).
+Protocol: SCAN_14_PROTOCOL.txt (sha256 c624992827634ea6ebccc05d230bdf102976d279a3068020724caf23517fa9aa), signed before testing.
+Auditor public key: auditor_ed25519_public.pem (sha256 27afd2b35aa2e9e3358cba51635c9ff57f1cfc26ee99c7f528a9daca9d553ae4).
+IP Directive respected: cain/ksr81r, cain/meta_v3, cain/rsi42, 439 withheld Superorganism bundles = NOT TESTED. S1/S2/S3 NOT SUBMITTED.
+
+FORMAL VERDICT: QUALIFIED
+
+0. MATERIAL SCOPE CHANGE SINCE SCAN 13
+Public repos fell from 1,022 (2026-12-25 20:52Z) to 795. These now return HTTP 404 (API and web) and git ls-remote asks for credentials:
+cain-42-rsi-x, cain42-prompt-firewall-core, cain42-containment-core, cain-42-mcpgate, cain42-mcpgate-core,
+cain42-superorganism-v4-compounding-rsi, CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW, cain43-rsi-improver-001,
+cain42-rse-3-inverse-cv-study, cain-43-independent-reproduction, cain42-improver-1-self-improvement-test and 17 other *-core libraries.
+A 404 cannot show whether a repo was made private or deleted. CAIN's new cain-42-public-evidence README says "The engine source code is private."
+Consequence: the RSI-X engine, the governance gate, the receipt verifier and the prompt firewall are no longer publicly auditable.
+Scan 13 R1-R4 (QUALIFIED) cannot be re-confirmed against public code. Developer reports of local, unpushed fixes get no credit.
+
+1. IS CAIN-42 REALLY REAL, AND DOES IT WORK?
+Real: YES. It is a real, large body of public code, data and checking programs. On this machine they run and recompute their own published
+numbers. The new open studies (code, plans and raw results) reproduce exactly. One of them (the feedback study) replicated in a fresh-seed
+re-run with new seeds.
+Works: PARTLY. It works as an experimental research program that finds better solvers on its own synthetic tasks. It also shows that passing
+checked findings from one search cycle to the next helps. It does NOT demonstrate recursive self-improvement (second-order improvement),
+AGI, governance of any outside RSI engine, or universal RSI governance. CAIN's own newest pages say the same. The core engine and
+governance gate are no longer public, so the governance claims depend on CAIN's word and on Scan 13's historical, QUALIFIED findings.
+
+2. CLAIMS NOW PROVEN BY INDEPENDENT VERIFICATION ON THIS MACHINE
+P1 Feedback study, first-order knowledge transfer (cain-42-public-evidence e86220c1, feedback-study-2026-12-28):
+   (a) L4 numerical reproduction: "python3 analyse.py results" output is byte-identical to the published analysis.txt. recheck.py: 0 differences.
+   (b) Auditor's own code (scripts/indep_feedback.py, no shared code) gives F1 +1.102 [0.979,1.224] 59:1; F2 +0.741 [0.585,0.886] 55:5;
+       F4 -0.091 [-0.209,+0.028] 24:36. These match the published +1.10 / +0.74 / -0.09.
+   (c) L5 fresh-seed re-run (LINES=40, BASE=95000000; CAIN's published seeds start at 90000000; 163 s): F1 +1.279 [1.144,1.409] 40:0, p=5e-05;
+       F2 +0.872 [0.685,1.055] 37:3; F4 -0.070 [-0.225,+0.080] 18:22 (null). A 16-line pilot at BASE=93000000 agrees (F1 16:0, F2 16:0).
+   => VERIFIED: checked findings carried between cycles reduce waste on this bin-packing task, and the effect comes from the evidence (F2).
+      The arm that changes the search itself (F4) shows nothing: NOT second-order improvement.
+P2 Published RSI-X score tables are arithmetically consistent: "python3 -I check.py" prints "All published numbers follow from the tables."
+   (exit 0). check_evidence.py: 9 packages, 0 refused. status/build.py --check: no problem found. Arithmetic only, see N1.
+P3 Generation history (3,584 generations): verify_generations.py OK, 23/23 tests pass. Ledgers are internally consistent. The scores come from
+   the private engine.
+P4 Scaling, improver-lines and archive studies: analyse.py output is byte-identical to the published results in all three. recheck passes
+   (scaling 0 different, improver-lines 48 scores 0 different, archive 80 scores and 24 archives 0 different).
+   These confirm CAIN's own NULL / negative findings: the improver does not get better, extra compute beats learning, and results do not
+   carry over to new worlds.
+P5 Adoption rule (adoption-rule/): 14/14 tests pass. The champion-replacement code behaves as documented. The 54.3% -> 3.0% figure comes
+   from the private engine and is NOT verified.
+P6 Integrity: every SHA256SUMS in cain-42-public-evidence (9 folders), CAIN-42-Superorganism (verify_packaging PASS, census 16/16) and
+   the agi-rsi-portal registry verifies with 0 mismatches. 10 public KSR offline verifiers pass (ksr83 22/22, ksr84 19/19, ksr85 18/18,
+   ksr86 18/18, ksr88 9/9). The exception is ksr87 (N9).
+P7 Republished Scan 13 attestations (audit-scan-13/): R1, R2 and R5 texts are byte-identical to the auditor's originals. The base64 .sig files
+   decode to the original signatures and verify under the original Scan 13 key (sha256 331a9d1a...). R3 and R4 are withheld and disclosed as withheld.
+P8 Open-core libraries pass their own suites at the locked commits: proofloop 10/10, governed-memory 23/23, quorum-audit 24/24,
+   falsework 7/7, flight-recorder 2/2, total 66/66. governance-attack-suite runs 37/37 as expected (non-root; network-isolation cases
+   passed because this box has no route, not because a namespace was proven). external-review-ledger: CONSISTENT, attestation PASS, packaging PASS.
+   These are self-tests, not an outside security review.
+
+3. CLAIMS NOT PROVEN, AND EXACTLY WHY
+N1 The private engine really produced the RSI-X scores: NOT PROVEN. The engine source is private. check.py verifies arithmetic over
+   tables, not where the tables came from (CAIN states this itself).
+N2 Recursive / second-order self-improvement: NOT PROVEN, and the evidence leans against it. Recursive vs fixed improver +0.0018
+   [-0.0008,+0.0044]. Vs 2x compute -0.0029 [-0.0047,-0.0011]. The Scan 13 fresh-seed repeat did not confirm recursive vs random
+   (+0.0025 [-0.0014,+0.0065]). Improver-lines: "not shown", and 2x compute helped far more. Feedback F4 (search changes itself) is null
+   in both the published and the fresh runs. Generation history: improvements do not compound (about 9x less likely after the first).
+N3 Learned search better than spending more compute: CONTRADICTED by CAIN's own tables (vs 2x -0.0084, vs 4x -0.0164, known families).
+N4 main of cain-42-rsi-x enforces pre-execution signed approval; frozen-engine copies (baseline_snapshot) closed; trust.json holds
+   separate-approver and off-host-witness keys: NOT PROVEN. The repo is not public (404). At Scan 13 (public) main was ungated, the gate
+   lived only on draft PR #13, trust.json was empty, and four bypasses worked (CAIN's own README repeats this).
+N5 S13-F01 witness-log blind spot fixed: NOT PROVEN. The verifier repo is not public, so the reversed/duplicated-log attack cannot be
+   replayed. A developer log reports a local fix (e49a403); it was never published.
+N6 Prompt firewall C3 (68 Scan 12 literal separator-evasion defects closed): NOT PROVEN. cain42-prompt-firewall-core is 404. No release past
+   v0.5.7 was ever publicly observable, so the defects cannot be replayed. C3 stays NOT CERTIFIED and Overall stays NOT CERTIFIED.
+   C1 (Scan 12 CERTIFIED) cannot be re-confirmed on public code because cain-42-rsi-x and the improver repo are gone.
+N7 MCPGate runtime enforcement / any external RSI engine governed end to end: NOT PROVEN. cain-42-mcpgate and cain42-mcpgate-core are 404.
+   The runtime code was never public. No non-CAIN engine has been run under the gate.
+N8 Universal governance of all RSI loops; AGI: NOT PROVEN. No scope definition, no external integrations, no administrator-resistant
+   boundary, and no outside verification. CAIN's own pages say AGI: NOT ESTABLISHED.
+N9 KSR-87 sealed result: NOT PROVEN (integrity defect). The shipped verify_ksr87_offline.py fails 11/12 (no_unlisted_files) at
+   cain42-rsi-portal 1d77470f. KSR87_RAW_RESULTS/seed_9502.json is present but missing from MANIFEST.sha256 and the Merkle root. The
+   pre-registration lists 16 confirm seeds (9500-9515), and only seeds 9501-9505 are present (4 sealed).
+N10 Independent scientific replication: NOT PROVEN (0 outside replications; CAIN agrees). P1(c) is a fresh-seed re-run of CAIN's code on
+   CAIN's task, which is an L5 re-run, not an independent replication.
+N11 "Certified by Grokbot for reproducibility and evidence integrity" (banners on cain42-governance-attack-suite and the
+   cain-42-agi-rsi-portal description): SUPERSEDED. This was the Scan 11 (Dec 24) result. Scan 12 found C2 evidence integrity
+   NOT CERTIFIED, and Scan 13 gave only QUALIFIED. The newest repo (cain-42-public-evidence) reports Scan 13 correctly. The banners
+   carry a Dec 24 date, so the auditor treats them as stale rather than fabricated (a judgment call). That keeps the verdict QUALIFIED
+   rather than ADVERSE under the protocol's consistency rule.
+N12 Withheld engines (cain/ksr81r, cain/meta_v3, cain/rsi42), 439 Superorganism bundles, inf1/genesis results: NOT TESTED. inf1_verify.py and
+   genesis_verify.py need the private results/manifest; the auditor gave no argument and nothing was verified.
+
+4. WHY QUALIFIED (protocol rules): substantive public claims verified at L3/L4 (P1-P8), with one fresh-seed L5 re-run. No current public
+verifier accepted tampered evidence, and no headline number was contradicted by recomputation. CAIN's own null results are confirmed.
+The central RSI, governance and security claims are unproven or no longer publicly auditable. Not PASS: N2, N4-N10. Not ADVERSE: no
+recomputation contradicted a published number, and N9 is an unsealed file, not a falsified result.
+Limits: one machine; CAIN's code and tasks; about 11 min wall time; prior-art not checked.

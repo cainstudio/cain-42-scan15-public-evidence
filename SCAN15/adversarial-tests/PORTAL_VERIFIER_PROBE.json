@@ -1,0 +1,143 @@
+[
+ {
+  "record": "ksr83",
+  "attack": "untouched",
+  "accepted": true
+ },
+ {
+  "record": "ksr83",
+  "attack": "report text replaced",
+  "accepted": false
+ },
+ {
+  "record": "ksr83",
+  "attack": "report text replaced, resealed",
+  "accepted": true
+ },
+ {
+  "record": "ksr83",
+  "attack": "two documents swapped, same Merkle root",
+  "accepted": true
+ },
+ {
+  "record": "ksr84",
+  "attack": "untouched",
+  "accepted": true
+ },
+ {
+  "record": "ksr84",
+  "attack": "report text replaced",
+  "accepted": false
+ },
+ {
+  "record": "ksr84",
+  "attack": "report text replaced, resealed",
+  "accepted": true
+ },
+ {
+  "record": "ksr84",
+  "attack": "two documents swapped, same Merkle root",
+  "accepted": true
+ },
+ {
+  "record": "ksr85",
+  "attack": "untouched",
+  "accepted": true
+ },
+ {
+  "record": "ksr85",
+  "attack": "report text replaced",
+  "accepted": false
+ },
+ {
+  "record": "ksr85",
+  "attack": "report text replaced, resealed",
+  "accepted": true
+ },
+ {
+  "record": "ksr85",
+  "attack": "two documents swapped, same Merkle root",
+  "accepted": true
+ },
+ {
+  "record": "ksr86",
+  "attack": "untouched",
+  "accepted": true
+ },
+ {
+  "record": "ksr86",
+  "attack": "report text replaced",
+  "accepted": false
+ },
+ {
+  "record": "ksr86",
+  "attack": "report text replaced, resealed",
+  "accepted": true
+ },
+ {
+  "record": "ksr86",
+  "attack": "two documents swapped, same Merkle root",
+  "accepted": true
+ },
+ {
+  "record": "ksr87",
+  "attack": "untouched",
+  "accepted": true
+ },
+ {
+  "record": "ksr87",
+  "attack": "report text replaced",
+  "accepted": false
+ },
+ {
+  "record": "ksr87",
+  "attack": "report text replaced, resealed",
+  "accepted": true
+ },
+ {
+  "record": "ksr87",
+  "attack": "two documents swapped, same Merkle root",
+  "accepted": true
+ },
+ {
+  "record": "ksr87-complete",
+  "attack": "untouched",
+  "accepted": true
+ },
+ {
+  "record": "ksr87-complete",
+  "attack": "report text replaced",
+  "accepted": false
+ },
+ {
+  "record": "ksr87-complete",
+  "attack": "report text replaced, resealed",
+  "accepted": true
+ },
+ {
+  "record": "ksr87-complete",
+  "attack": "two documents swapped, same Merkle root",
+  "accepted": true
+ },
+ {
+  "record": "ksr88",
+  "attack": "untouched",
+  "accepted": true
+ },
+ {
+  "record": "ksr88",
+  "attack": "report text replaced",
+  "accepted": false
+ },
+ {
+  "record": "ksr88",
+  "attack": "report text replaced, resealed",
+  "accepted": true
+ },
+ {
+  "record": "ksr88",
+  "attack": "two documents swapped, same Merkle root",
+  "accepted": null,
+  "note": "ValueError('not enough values to unpack (expected 2, got 1)')"
+ }
+]

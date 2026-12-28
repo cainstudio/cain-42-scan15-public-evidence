@@ -1,0 +1,32 @@
+{
+ "tested_commits": {
+  "cain-42-public-evidence": "e86220c1a18b469f471a32c7c2b40fe0bd6651ae",
+  "cain42-falsework": "5dceaa59f2b00dd9155280ef18854bd36e3ddccd",
+  "cain42-flight-recorder": "1d66ebb8fd4b3c9210ba7eff8f8a3a6ae7cbb027",
+  "cain42-governance-attack-suite": "3499203d56d1e6dbf8901f8ffc141651b587c3b9",
+  "cain42-governed-memory": "e3a510663d7fbc6d94b8dd5347ff194f2a5d83fe",
+  "cain42-proofloop": "3eb8c78012da0a7d5c703099416286a7ea5540ad",
+  "cain42-quorum-audit": "daefb03bb43f976ece3d3882fb94ab26e2d8d7df",
+  "cain42-rsi-portal": "2321f912272f29eac50a9f6abd40ab710b61396e"
+ },
+ "repair_commits": {
+  "cain42-rsi-portal": "8118a1f08c375df468f7c35a32ab6393f1d79693",
+  "cain42-falsework": "5dd7cfe94660905fe8cf2579abcda8ce1c88a511",
+  "cain42-governed-memory": "3ad9af7e4af0a351e771fd6a61947e2c6382d556",
+  "cain42-proofloop": "4d5894afa6ebe0c8391d5ef380d918276475aaae",
+  "cain42-quorum-audit": "e4516bc6e0e3b53f310edea2ffbc4ee8c6ce46e6"
+ },
+ "audit_status_commits": {
+  "cain-42-agi-rsi-portal": "f6c129c140a3b232372797268c029cf4f2511475",
+  "cain-42-changelogs": "1faa2e1da148fcb6e71b440552e152ab22f0b19b",
+  "cain-42-external-review-ledger": "57bc42d123797b3159241f33b2ed38482dcf3a8b",
+  "cain-42-huggingface-space": "8e6791538226624520d5692f82d774c95e7c3888",
+  "cain-studio-lab": "8cca324fc7df3e65d716dfac9cbe4448a4393f6d",
+  "cain42-governance-attack-suite": "ba587dbcbe5b7348ec25bbe45b819a15b7f2f99a",
+  "cainstudio": "a0f4724db126bef6dc962715a649e0cb722d4cb6"
+ },
+ "python": "3.14.4",
+ "numpy": "2.3.3",
+ "scipy": "1.16.2",
+ "compiler": "gcc 15.2.0"
+}

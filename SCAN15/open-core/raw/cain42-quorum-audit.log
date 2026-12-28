@@ -1,0 +1,34 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- WORK/run/oc/cain42-quorum-audit/.v/bin/python
+cachedir: .pytest_cache
+rootdir: WORK/run/oc/cain42-quorum-audit
+configfile: pyproject.toml
+collecting ... collected 24 items
+
+tests/test_adversarial.py::test_an_amount_that_is_not_a_finite_number_is_denied[nan0] PASSED [  4%]
+tests/test_adversarial.py::test_an_amount_that_is_not_a_finite_number_is_denied[nan1] PASSED [  8%]
+tests/test_adversarial.py::test_an_amount_that_is_not_a_finite_number_is_denied[inf] PASSED [ 12%]
+tests/test_adversarial.py::test_an_amount_that_is_not_a_finite_number_is_denied[-inf] PASSED [ 16%]
+tests/test_adversarial.py::test_an_amount_that_is_not_a_finite_number_is_denied[many] PASSED [ 20%]
+tests/test_adversarial.py::test_an_amount_that_is_not_a_finite_number_is_denied[amount5] PASSED [ 25%]
+tests/test_adversarial.py::test_an_amount_that_is_not_a_finite_number_is_denied[True] PASSED [ 29%]
+tests/test_adversarial.py::test_an_amount_that_is_not_a_finite_number_is_denied[10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000] PASSED [ 33%]
+tests/test_adversarial.py::test_nan_from_json_is_denied PASSED           [ 37%]
+tests/test_adversarial.py::test_one_person_is_one_approval[approvals0] PASSED [ 41%]
+tests/test_adversarial.py::test_one_person_is_one_approval[approvals1] PASSED [ 45%]
+tests/test_adversarial.py::test_one_person_is_one_approval[approvals2] PASSED [ 50%]
+tests/test_adversarial.py::test_one_person_is_one_approval[approvals3] PASSED [ 54%]
+tests/test_adversarial.py::test_one_person_is_one_approval[approvals4] PASSED [ 58%]
+tests/test_adversarial.py::test_one_person_is_one_approval[approvals5] PASSED [ 62%]
+tests/test_adversarial.py::test_someone_who_also_rejects_does_not_count PASSED [ 66%]
+tests/test_adversarial.py::test_two_people_and_ordinary_amounts_still_work PASSED [ 70%]
+tests/test_api.py::test_api PASSED                                       [ 75%]
+tests/test_p06.py::test_sound PASSED                                     [ 79%]
+tests/test_p06.py::test_unsound_when_n_le_2m PASSED                      [ 83%]
+tests/test_p06.py::test_bad_input PASSED                                 [ 87%]
+tests/test_p06.py::test_unsound_low_coverage PASSED                      [ 91%]
+tests/test_quorum.py::test_quorum_needs_approval_then_allows PASSED      [ 95%]
+tests/test_stress.py::test_many_layers PASSED                            [100%]
+
+============================== 24 passed in 0.48s ==============================
+EXIT=0

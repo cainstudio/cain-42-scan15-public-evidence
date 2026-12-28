@@ -1,0 +1,14 @@
+PASS manifest_hashes [[]]
+FAIL no_unlisted_files [['KSR87_RAW_RESULTS/seed_9502.json']]
+PASS merkle_root
+PASS arity_2_zero [{'n': 31, 'expressible': 0, 'rate': 0.0}]
+PASS arity_3_all [{'n': 31, 'expressible': 31, 'rate': 1.0}]
+PASS binary_synth_zero [{'n': 31, 'repaired': 0, 'rate': 0.0}]
+PASS sweep_monotone [[0.596, 0.719, 0.858, 0.981, 1.0, 1.0]]
+PASS no_admission_at_40 [0]
+PASS admission_needs_full_coverage [(0.976, 1.0)]
+PASS verdicts_follow
+PASS status_line
+PASS mode_is_exploratory
+
+11/12 checks passed

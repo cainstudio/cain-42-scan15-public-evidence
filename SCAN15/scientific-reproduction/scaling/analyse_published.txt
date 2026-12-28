@@ -1,0 +1,546 @@
+P1 more compute, home world (16 against 1): mean +1.407 [+1.257, +1.557], median +1.399, 60:0, Holm p=9.78e-11 YES
+P2 a doubling brings less later (1 to 4, minus 4 to 16): mean +0.329 [+0.249, +0.412], median +0.331, 51:9, Holm p=4.14e-08 YES
+P3 transfer: result of 16 against best fit, foreign worlds: mean -11.379 [-15.414, -7.804], median -3.524, 0:60, Holm p=9.78e-11 NO, THE OPPOSITE
+P4 more compute, foreign worlds (16 against 1): mean +15.986 [+5.669, +27.503], median +0.316, 32:28, Holm p=0.0575 NOT SHOWN
+P5 eight separate searches against one, equal compute: mean -0.319 [-0.396, -0.242], median -0.292, 8:52, Holm p=4.14e-08 NO, THE OPPOSITE
+P6 four times as careful an exam, equal compute: mean -0.895 [-1.067, -0.723], median -0.971, 4:56, Holm p=9.74e-10 NO, THE OPPOSITE
+{
+ "curve": {
+  "250": {
+   "home waste %": 4.043,
+   "home waste on training data %": 4.305,
+   "foreign waste %": 33.823,
+   "foreign waste, median %": 4.303,
+   "kinds kept": 34.3,
+   "changes from start to winner": 3.7
+  },
+  "500": {
+   "home waste %": 3.6,
+   "home waste on training data %": 3.956,
+   "foreign waste %": 39.567,
+   "foreign waste, median %": 6.626,
+   "kinds kept": 51.5,
+   "changes from start to winner": 6.7,
+   "gain of this doubling, home": {
+    "mean": 0.4423,
+    "low": 0.3349,
+    "high": 0.5538,
+    "median": 0.2881,
+    "better": 52,
+    "worse": 4,
+    "p": 1.224304647314094e-09
+   },
+   "gain of this doubling, foreign": {
+    "mean": -5.7448,
+    "low": -16.1691,
+    "high": 3.996,
+    "median": -0.38,
+    "better": 17,
+    "worse": 39,
+    "p": 0.02880839031271766
+   },
+   "winner replaced": 81,
+   "of these worse at home on new tasks": 13,
+   "better at home but worse in foreign worlds": 47
+  },
+  "1000": {
+   "home waste %": 3.019,
+   "home waste on training data %": 3.412,
+   "foreign waste %": 31.25,
+   "foreign waste, median %": 7.4,
+   "kinds kept": 66.3,
+   "changes from start to winner": 9,
+   "gain of this doubling, home": {
+    "mean": 0.5812,
+    "low": 0.4587,
+    "high": 0.705,
+    "median": 0.4892,
+    "better": 51,
+    "worse": 3,
+    "p": 5.516417481944475e-10
+   },
+   "gain of this doubling, foreign": {
+    "mean": 8.3176,
+    "low": -1.6605,
+    "high": 19.0822,
+    "median": 0.0,
+    "better": 28,
+    "worse": 26,
+    "p": 0.4936517056867479
+   },
+   "winner replaced": 91,
+   "of these worse at home on new tasks": 11,
+   "better at home but worse in foreign worlds": 45
+  },
+  "2000": {
+   "home waste %": 2.429,
+   "home waste on training data %": 2.789,
+   "foreign waste %": 22.198,
+   "foreign waste, median %": 7.456,
+   "kinds kept": 73.0,
+   "changes from start to winner": 11.3,
+   "gain of this doubling, home": {
+    "mean": 0.59,
+    "low": 0.4839,
+    "high": 0.6975,
+    "median": 0.516,
+    "better": 57,
+    "worse": 1,
+    "p": 4.3216275754762354e-11
+   },
+   "gain of this doubling, foreign": {
+    "mean": 9.0514,
+    "low": 1.5551,
+    "high": 16.9391,
+    "median": 0.0243,
+    "better": 30,
+    "worse": 28,
+    "p": 0.1465877520433444
+   },
+   "winner replaced": 96,
+   "of these worse at home on new tasks": 9,
+   "better at home but worse in foreign worlds": 44
+  },
+  "4000": {
+   "home waste %": 1.987,
+   "home waste on training data %": 2.295,
+   "foreign waste %": 14.421,
+   "foreign waste, median %": 7.486,
+   "kinds kept": 75.8,
+   "changes from start to winner": 13.9,
+   "gain of this doubling, home": {
+    "mean": 0.4423,
+    "low": 0.353,
+    "high": 0.535,
+    "median": 0.4094,
+    "better": 53,
+    "worse": 6,
+    "p": 1.707404849613132e-10
+   },
+   "gain of this doubling, foreign": {
+    "mean": 7.7779,
+    "low": 3.1986,
+    "high": 12.9318,
+    "median": -0.0165,
+    "better": 28,
+    "worse": 32,
+    "p": 0.6012012645734974
+   },
+   "winner replaced": 100,
+   "of these worse at home on new tasks": 18,
+   "better at home but worse in foreign worlds": 43
+  },
+  "8000": {
+   "home waste %": 1.751,
+   "home waste on training data %": 1.974,
+   "foreign waste %": 12.311,
+   "foreign waste, median %": 7.124,
+   "kinds kept": 77.9,
+   "changes from start to winner": 17.9,
+   "gain of this doubling, home": {
+    "mean": 0.2363,
+    "low": 0.1717,
+    "high": 0.3084,
+    "median": 0.1661,
+    "better": 50,
+    "worse": 8,
+    "p": 4.935157665592853e-09
+   },
+   "gain of this doubling, foreign": {
+    "mean": 2.1096,
+    "low": -2.7194,
+    "high": 7.8802,
+    "median": 0.1699,
+    "better": 36,
+    "worse": 23,
+    "p": 0.23600470476346203
+   },
+   "winner replaced": 102,
+   "of these worse at home on new tasks": 22,
+   "better at home but worse in foreign worlds": 36
+  },
+  "16000": {
+   "home waste %": 1.613,
+   "home waste on training data %": 1.797,
+   "foreign waste %": 15.264,
+   "foreign waste, median %": 7.085,
+   "kinds kept": 79.4,
+   "changes from start to winner": 21.7,
+   "gain of this doubling, home": {
+    "mean": 0.1378,
+    "low": 0.0947,
+    "high": 0.1865,
+    "median": 0.1221,
+    "better": 50,
+    "worse": 7,
+    "p": 3.13299372922421e-08
+   },
+   "gain of this doubling, foreign": {
+    "mean": -2.9531,
+    "low": -6.3219,
+    "high": -0.0894,
+    "median": -0.1081,
+    "better": 24,
+    "worse": 34,
+    "p": 0.17177442138000076
+   },
+   "winner replaced": 99,
+   "of these worse at home on new tasks": 24,
+   "better at home but worse in foreign worlds": 42
+  }
+ },
+ "worlds": {
+  "uniform": {
+   "P1 more compute, home world (16 against 1)": {
+    "mean": 1.2346,
+    "low": 1.044,
+    "high": 1.4296,
+    "median": 1.1005,
+    "better": 60,
+    "worse": 0,
+    "p": 1.6295557943119345e-11
+   },
+   "P2 a doubling brings less later (1 to 4, minus 4 to 16)": {
+    "mean": 0.3096,
+    "low": 0.2139,
+    "high": 0.4084,
+    "median": 0.2296,
+    "better": 42,
+    "worse": 18,
+    "p": 1.773289813455639e-06
+   },
+   "P3 transfer: result of 16 against best fit, foreign worlds": {
+    "mean": -6.6046,
+    "low": -10.385,
+    "high": -3.5383,
+    "median": -3.0376,
+    "better": 0,
+    "worse": 60,
+    "p": 1.6295557943119345e-11
+   },
+   "P4 more compute, foreign worlds (16 against 1)": {
+    "mean": 28.3314,
+    "low": 15.1183,
+    "high": 43.3912,
+    "median": 1.1162,
+    "better": 42,
+    "worse": 18,
+    "p": 0.0015095002696703438
+   },
+   "P5 eight separate searches against one, equal compute": {
+    "mean": -0.2205,
+    "low": -0.3104,
+    "high": -0.1294,
+    "median": -0.247,
+    "better": 14,
+    "worse": 46,
+    "p": 1.957099667218923e-05
+   },
+   "P6 four times as careful an exam, equal compute": {
+    "mean": -0.9482,
+    "low": -1.159,
+    "high": -0.7402,
+    "median": -0.6967,
+    "better": 3,
+    "worse": 56,
+    "p": 1.3332716768418377e-10
+   },
+   "best fit home waste %": 4.607
+  },
+  "weibull": {
+   "P1 more compute, home world (16 against 1)": {
+    "mean": 1.5783,
+    "low": 1.3566,
+    "high": 1.8025,
+    "median": 1.347,
+    "better": 60,
+    "worse": 0,
+    "p": 1.6295557943119345e-11
+   },
+   "P2 a doubling brings less later (1 to 4, minus 4 to 16)": {
+    "mean": 0.3486,
+    "low": 0.2046,
+    "high": 0.4898,
+    "median": 0.3006,
+    "better": 49,
+    "worse": 11,
+    "p": 1.0356163380362948e-05
+   },
+   "P3 transfer: result of 16 against best fit, foreign worlds": {
+    "mean": -16.1542,
+    "low": -23.9338,
+    "high": -9.4994,
+    "median": -3.4788,
+    "better": 0,
+    "worse": 60,
+    "p": 1.6295557943119345e-11
+   },
+   "P4 more compute, foreign worlds (16 against 1)": {
+    "mean": 3.6399,
+    "low": -9.1028,
+    "high": 17.0097,
+    "median": -0.1318,
+    "better": 29,
+    "worse": 31,
+    "p": 0.526669740896324
+   },
+   "P5 eight separate searches against one, equal compute": {
+    "mean": -0.4166,
+    "low": -0.5323,
+    "high": -0.3005,
+    "median": -0.384,
+    "better": 10,
+    "worse": 50,
+    "p": 8.023090548579617e-08
+   },
+   "P6 four times as careful an exam, equal compute": {
+    "mean": -0.8412,
+    "low": -1.095,
+    "high": -0.5799,
+    "median": -0.5326,
+    "better": 10,
+    "worse": 50,
+    "p": 8.704252796308214e-08
+   },
+   "best fit home waste %": 4.259
+  }
+ },
+ "foreign by world, 16 against best fit": {
+  "weibull, larger bins": {
+   "from uniform": {
+    "mean": 0.7865,
+    "low": 0.6097,
+    "high": 0.9198,
+    "median": 0.886,
+    "better": 58,
+    "worse": 2,
+    "p": 6.558597548410641e-10
+   },
+   "from weibull": {
+    "mean": -11.6544,
+    "low": -20.1475,
+    "high": -4.2816,
+    "median": 1.2942,
+    "better": 46,
+    "worse": 13,
+    "p": 0.06890193962081394
+   }
+  },
+  "uniform, smaller bins": {
+   "from uniform": {
+    "mean": 0.0933,
+    "low": 0.0448,
+    "high": 0.1392,
+    "median": 0.1425,
+    "better": 44,
+    "worse": 15,
+    "p": 0.0005021312034716271
+   },
+   "from weibull": {
+    "mean": -0.7117,
+    "low": -0.8381,
+    "high": -0.5885,
+    "median": -0.5797,
+    "better": 3,
+    "worse": 57,
+    "p": 2.980117138155629e-11
+   }
+  },
+  "two sizes": {
+   "from uniform": {
+    "mean": -11.7352,
+    "low": -12.8456,
+    "high": -10.5946,
+    "median": -12.2352,
+    "better": 0,
+    "worse": 59,
+    "p": 2.3900953516978203e-11
+   },
+   "from weibull": {
+    "mean": -14.5406,
+    "low": -16.9739,
+    "high": -12.5425,
+    "median": -12.9237,
+    "better": 1,
+    "worse": 59,
+    "p": 1.7141493981716166e-11
+   }
+  },
+  "many small": {
+   "from uniform": {
+    "mean": -15.563,
+    "low": -30.6795,
+    "high": -3.5162,
+    "median": -0.2971,
+    "better": 5,
+    "worse": 53,
+    "p": 4.4757995760721324e-10
+   },
+   "from weibull": {
+    "mean": -37.7101,
+    "low": -62.7698,
+    "high": -17.1031,
+    "median": -0.2187,
+    "better": 17,
+    "worse": 42,
+    "p": 2.1423819215552174e-05
+   }
+  }
+ },
+ "splits against one search": {
+  "2": {
+   "mean": -0.0242,
+   "low": -0.0806,
+   "high": 0.0324,
+   "median": -0.011,
+   "better": 29,
+   "worse": 30,
+   "p": 0.40638198697952266
+  },
+  "4": {
+   "mean": -0.1685,
+   "low": -0.2542,
+   "high": -0.0871,
+   "median": -0.11,
+   "better": 19,
+   "worse": 41,
+   "p": 0.0003369482178378627
+  },
+  "8": {
+   "mean": -0.3186,
+   "low": -0.3959,
+   "high": -0.2417,
+   "median": -0.292,
+   "better": 8,
+   "worse": 52,
+   "p": 1.8629980589316482e-08
+  }
+ },
+ "exam size against 4 instances": {
+  "1": {
+   "mean": 0.0607,
+   "low": -0.0725,
+   "high": 0.178,
+   "median": 0.1,
+   "better": 35,
+   "worse": 25,
+   "p": 0.06150504493168917
+  },
+  "16": {
+   "mean": -0.8947,
+   "low": -1.0672,
+   "high": -0.7226,
+   "median": -0.9708,
+   "better": 4,
+   "worse": 56,
+   "p": 2.436111642215661e-10
+  },
+  "64": {
+   "mean": -1.978,
+   "low": -2.1336,
+   "high": -1.815,
+   "median": -2.1203,
+   "better": 1,
+   "worse": 59,
+   "p": 1.7141493981716166e-11
+  }
+ },
+ "collapses: winners at least 20 points worse than best fit": {
+  "250": {
+   "in any foreign world": 30,
+   "of": 120
+  },
+  "500": {
+   "in any foreign world": 37,
+   "of": 120
+  },
+  "1000": {
+   "in any foreign world": 36,
+   "of": 120
+  },
+  "2000": {
+   "in any foreign world": 29,
+   "of": 120
+  },
+  "4000": {
+   "in any foreign world": 25,
+   "of": 120
+  },
+  "8000": {
+   "in any foreign world": 22,
+   "of": 120
+  },
+  "16000": {
+   "in any foreign world": 25,
+   "of": 120
+  }
+ },
+ "improved improvers against the first one, by compute (weibull)": {
+  "250": {
+   "per improver": [
+    0.074,
+    0.043,
+    0.134,
+    0.008,
+    -0.05
+   ],
+   "mean": 0.042
+  },
+  "500": {
+   "per improver": [
+    0.065,
+    -0.061,
+    0.319,
+    0.013,
+    -0.075
+   ],
+   "mean": 0.052
+  },
+  "1000": {
+   "per improver": [
+    0.447,
+    -0.037,
+    0.538,
+    0.375,
+    0.147
+   ],
+   "mean": 0.294
+  },
+  "2000": {
+   "per improver": [
+    0.351,
+    0.249,
+    0.481,
+    0.185,
+    0.077
+   ],
+   "mean": 0.269
+  },
+  "4000": {
+   "per improver": [
+    0.156,
+    0.056,
+    0.225,
+    0.039,
+    -0.037
+   ],
+   "mean": 0.088
+  },
+  "8000": {
+   "per improver": [
+    0.018,
+    -0.047,
+    0.072,
+    -0.058,
+    -0.082
+   ],
+   "mean": -0.019
+  }
+ },
+ "cpu seconds": {
+  "compute": 2607,
+  "split": 1857,
+  "exam": 2383,
+  "improver": 1883
+ }
+}

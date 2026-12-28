@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- WORK/run/oc/cain42-governed-memory/.v/bin/python
+cachedir: .pytest_cache
+rootdir: WORK/run/oc/cain42-governed-memory
+configfile: pyproject.toml
+collecting ... collected 23 items
+
+tests/test_adversarial.py::test_untouched_history_passes PASSED          [  4%]
+tests/test_adversarial.py::test_a_changed_log_is_found[end cut] PASSED   [  8%]
+tests/test_adversarial.py::test_a_changed_log_is_found[start cut] PASSED [ 13%]
+tests/test_adversarial.py::test_a_changed_log_is_found[line removed] PASSED [ 17%]
+tests/test_adversarial.py::test_a_changed_log_is_found[reordered] PASSED [ 21%]
+tests/test_adversarial.py::test_a_changed_log_is_found[line repeated] PASSED [ 26%]
+tests/test_adversarial.py::test_a_changed_log_is_found[not json] PASSED  [ 30%]
+tests/test_adversarial.py::test_a_changed_log_is_found[not an event] PASSED [ 34%]
+tests/test_adversarial.py::test_a_missing_log_is_found PASSED            [ 39%]
+tests/test_adversarial.py::test_a_changed_stored_value_is_found[False] PASSED [ 43%]
+tests/test_adversarial.py::test_a_changed_stored_value_is_found[True] PASSED [ 47%]
+tests/test_adversarial.py::test_a_removed_stored_value_is_found PASSED   [ 52%]
+tests/test_adversarial.py::test_a_completely_rewritten_history_needs_the_head_kept_elsewhere PASSED [ 56%]
+tests/test_adversarial.py::test_refused_writes_are_in_the_chain PASSED   [ 60%]
+tests/test_adversarial.py::test_an_older_log_still_passes_and_is_reported PASSED [ 65%]
+tests/test_adversarial.py::test_threads_keep_one_chain PASSED            [ 69%]
+tests/test_adversarial.py::test_two_open_stores_keep_both_writes PASSED  [ 73%]
+tests/test_api.py::test_api_auth_and_conflict PASSED                     [ 78%]
+tests/test_p01.py::test_ready PASSED                                     [ 82%]
+tests/test_p01.py::test_not_ready_on_leak PASSED                         [ 86%]
+tests/test_store.py::test_put_get_verify PASSED                          [ 91%]
+tests/test_stress.py::test_many_writes_and_verify PASSED                 [ 95%]
+tests/test_stress.py::test_bad_input_eval PASSED                         [100%]
+
+============================== 23 passed in 4.20s ==============================
+EXIT=0
