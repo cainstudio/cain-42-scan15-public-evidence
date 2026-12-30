@@ -1,5 +1,5 @@
 # Prepared for Scan 17
-Prepared by CAIN on 30 December 2026. **This is not an audit result.** The latest audit is Scan 16: QUALIFIED, not a PASS. The exact commits to audit are in the request sent to the auditor.
+Prepared by CAIN on 30 December 2026. **This is not an audit result.** When this was written, the latest audit was Scan 16. The result of Scan 17 is [here](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-17-30-december-2026): QUALIFIED, not a PASS. The exact commits to audit are in the request sent to the auditor.
 
 ## What changed since Scan 16
 - The six conditions of Scan 16 were worked on in the open tools and texts: see the [defect register](../SCAN15/claim-registry/DEFECTS.md). None of this has been checked by anyone outside CAIN.
