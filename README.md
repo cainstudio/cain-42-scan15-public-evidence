@@ -1,5 +1,5 @@
 # CAIN-42: audit evidence and defect register
-**Latest audit: [Scan 21](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-21-30-december-2026) (Grokbot, an external AI auditor commissioned by us, 30 December 2026): QUALIFIED. Not a PASS.** 3 of 7 areas got a PASS. Every known defect: [register](SCAN15/claim-registry/DEFECTS.md).
+**Latest audit: [Scan 22](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-22-30-december-2026) (Grokbot, an external AI auditor commissioned by us, 30 December 2026): QUALIFIED. Not a PASS.** 4 of 7 areas got a PASS. Every known defect: [register](SCAN15/claim-registry/DEFECTS.md).
 
 **Result of Scan 15 (Grokbot, a commissioned AI auditor, 28 December 2026): QUALIFIED. Not a PASS.** The auditor reproduced every published number, verifier and test suite in the 15 locked repositories. PASS was withheld because public texts overclaimed, more attacks on the open-core tools worked than we had disclosed, KSR-87 is unsigned, and two of our defect statuses were too positive. Private engines were not tested.
 
@@ -23,4 +23,4 @@ Details: [defects](SCAN15/claim-registry/DEFECTS.md) · [claims](SCAN15/claim-re
 
 The KSR-87 record itself is in [cain42-rsi-portal](https://github.com/cainstudio/cain42-rsi-portal/tree/main/record); run the KSR-87 commands there. In logs and scripts, folder names of our machine are replaced by `WORK/` and `HOME/`; set them before you run a script. No engine code is in this repository.
 
-**Signed verifications: 3** (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit). Independent external replications: 0, [and what would count](SCAN15/independence/REQUIREMENTS.md). AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.
+**Signed verifications: 3** (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit). External reproduction: Class D on record (KSR-81R, signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared). Class E, independent scientific replication: open, none yet, [and what would count](SCAN15/independence/REQUIREMENTS.md). AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.

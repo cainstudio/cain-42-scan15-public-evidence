@@ -120,11 +120,32 @@ Verdict **QUALIFIED**, not a PASS. 3 of 7 areas PASS (open-core tools, main scie
 
 | Finding | Weight | Status | What is still true |
 |---|---|---|---|
-| **S21-01** DEFECTS.md S20-02 marked CORRECTED but stale texts remained (portal 7 files, FIRME_AI_REPOSITORY_MAP.md, status/repositories.json, HF index.html) | medium | **CORRECTED** | Updated after Scan 21 to name Scan 21; register rows corrected. |
-| **S21-02** cain-42-agi-rsi-portal 7 files + live portal showed Scan 19 with misquote | low | **CORRECTED in repo** | Portal repo updated to Scan 21; live GitHub Pages needs deploy/refresh. |
-| **S21-03** FIRME_AI_REPOSITORY_MAP.md / status/repositories.json named Scan 19; HF index.html named Scan 18 | low | **CORRECTED** | Updated to Scan 21. |
+| **S21-01** DEFECTS.md S20-02 marked CORRECTED but stale texts remained (portal 7 files, FIRME_AI_REPOSITORY_MAP.md, status/repositories.json, HF index.html) | medium | **PARTLY CORRECTED, THEN CORRECTED AGAIN** | We wrote CORRECTED here while wrong texts remained (found by Scan 22, S22-05). The remaining texts were changed after Scan 22, see S22-01 to S22-03. |
+| **S21-02** cain-42-agi-rsi-portal 7 files + live portal showed Scan 19 with misquote | low | **PARTLY CORRECTED, THEN CORRECTED AGAIN** | Three Markdown pages were right; index.html, evidence.html, investors.html and registry/CURRENT_STATUS.json still said 5 of 7 instead of 3 of 7 (S22-01). Changed after Scan 22. |
+| **S21-03** FIRME_AI_REPOSITORY_MAP.md / status/repositories.json named Scan 19; HF index.html named Scan 18 | low | **PARTLY CORRECTED, THEN CORRECTED AGAIN** | The map and repositories.json were right; the HF index.html said 5 of 7 instead of 3 of 7 (S22-02). Changed after Scan 22. |
 | **S21-04** class-e-replication-kit/study duplicated inherited-step-size-2026-12-30 causing check_evidence.py exit 1 (CI run 52832496426 failed) | medium | **CORRECTED** | Duplicate study copy removed; kit now references canonical root study; `check_evidence.py .` passes (72 packages, 0 refused). |
 | **S21-05** reconciliation/ not in SCAN15 SHA256SUMS (its own list passes) | info | DISCLOSED | No Class E claim; no nonzero replication-count claim. |
 | **S21-06** carried-over disclosed classes (K-2/K-3, D-3, F-14..F-17 etc.) | info | DISCLOSED | unchanged. |
 
 Open-core test suites: **367 passed** (proofloop 54, governed-memory 133, quorum-audit 124, falsework 50, flight-recorder 6).
+
+## Found by Scan 22 (30 December 2026)
+Verdict **QUALIFIED**, not a PASS. 4 of 7 areas PASS (open-core tools; evidence checks, KSR records and studies; artifact integrity; live pages). S21-04 is closed. No number was found to be wrong. What blocked a PASS were status texts, this register, and our own pushes during the audit. The repairs below were checked by us only.
+
+| Finding | Weight | Status | What is still true |
+|---|---|---|---|
+| **S22-01** four portal files and the live portal said Scan 21 gave a PASS to 5 of 7 areas; it was 3 of 7 | medium | **CORRECTED** | The text now describes Scan 22. We searched all tracked files of the 15 repositories, not only the lines named. |
+| **S22-02** huggingface-space index.html said the same | low | **CORRECTED** | - |
+| **S22-03** several places still named Scan 20 as the latest audit | low | **CORRECTED** | Our own search also found seven front pages and two old audit pages that still described Scan 17. Descriptions and dated pages now point to the audit list instead of naming a scan. |
+| **S22-04** links to a Scan 21 section that did not exist | low | **CORRECTED** | - |
+| **S22-05** this register called S21-01, S21-02 and S21-03 corrected too early | medium | **CORRECTED** | The three rows above say what happened. |
+| **S22-06** seven commits were pushed while the audit was running | medium | OPEN | This can only be shown by an audit during which nothing is pushed. |
+| **S22-07** banners on 766 dated pages named an older scan | info | **CORRECTED** | They now point to the audit list. |
+| **S22-08** carried over: F-15; two tests need a program built with gcc; two scripts cannot run as packaged; names with a visible space | info | OPEN, DISCLOSED | unchanged |
+
+## Found by us after Scan 21
+| Finding | Weight | Status | What is still true |
+|---|---|---|---|
+| **C-01** quorum-audit: one request of about 4,000 characters with `%25` codes nested many times kept the check busy for 25 seconds | low | **REPAIRED** (`f0b8a8e`) | Such a request is now denied at once. The repair after Scan 17 had caused it. |
+
+Open-core test suites now: **386 passed** (proofloop 54, governed-memory 133, quorum-audit 143, falsework 50, flight-recorder 6). Scan 22 measured 367, before the 19 new tests in quorum-audit.
