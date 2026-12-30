@@ -1,0 +1,128 @@
+{
+  "schema": "cain42.replication_registry.v1",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "scope": "local-workspace evidence reconciliation (no new experiments run)",
+  "rules": [
+    "Do not assert stale zero without checking canonical record.",
+    "Missing evidence = unverified, not never happened.",
+    "Do not collapse categories.",
+    "Seeds/runs inside one campaign are not independent replication campaigns unless evidenced as such."
+  ],
+  "categories": {
+    "repeated_experimental_executions": {
+      "verified_count": "MANY (not fully enumerated)",
+      "notes": "Internal experiment/seal records exist (e.g. omega-seal *replication* named seals in HF space census: 9 files) and many other experiment runs; these are internal execution artifacts, not independent scientific replications."
+    },
+    "reproducibility_verifications": {
+      "verified_count": "PARTIALLY RECONCILED",
+      "notes": "Includes internal re-runs and the KSR-81R reproduction records listed below."
+    },
+    "independent_researcher_replications": {
+      "verified_count": "PARTIALLY RECONCILED (1 self-declared)",
+      "notes": "Darla Brown self-declared independent/unaffiliated and reproduced KSR-81R on own device; independence not externally adjudicated beyond declaration."
+    },
+    "independent_external_replications": {
+      "verified_count": "PARTIALLY RECONCILED (1 signed reproduction + 1 unsigned reported)",
+      "notes": "See entries; frozen-engine KSR-81R scope only; not Class E."
+    },
+    "independent_scientific_replications_class_e": {
+      "verified_count": "OPEN / not established",
+      "notes": "Per local canonical record: no unaffiliated re-implementation generating new evidence on fresh holdout seeds; two-lab Gate G5/G remains unpassed."
+    },
+    "signed_reviews_attestations": {
+      "verified_count": "2 documented + Grokbot audits",
+      "notes": "Signed reviews/attestations are not experimental replications."
+    }
+  },
+  "entries": [
+    {
+      "replication_id": "REP-2026-12-15-DARLA-BROWN-KSR81R",
+      "experiment": "KSR-81R frozen-engine reproduction",
+      "original_experiment_reference": "KSR-81R (frozen engine; subject to 2026-12-15 KSR-143R equal-compute correction)",
+      "date": "2026-12-15",
+      "executor": "Darla Brown",
+      "affiliation": "Independent, unaffiliated (self-declared)",
+      "environment": "Android/Termux aarch64, Python 3.14.10, 775.1s",
+      "code_version": "frozen KSR-81R engine (commit not recorded in local summary; see Zenodo/attestation)",
+      "configuration": "40 seeds (per record)",
+      "original_result": "KSR-81R reported results (per bundle)",
+      "replicated_result": "REPRODUCED 14/14 primary, 2/2 structural, 0 determinism mismatches over 40 seeds; 6 disclosed secondary null-control deviations",
+      "evidence_paths": [
+        "https://zenodo.org/records/25246277",
+        "https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown",
+        "/root/cain42_audit_prep/census/cain42-agi-rsi-evidence-2026-12-14/INDEPENDENT_REPLICATION.md"
+      ],
+      "sha256_or_signature": "Ed25519 attestation dIj50sldHD+gXRtz8M6NHG3/z/Fo2ZamemELJPeYX7c= verifies 11/11; Darla_Brown_DIGEST.sha256 on Zenodo; bundle sha256 101c43f0... (per record)",
+      "independence_classification": "Class D external live frozen-engine reproduction (self-declared independent); NOT Class E independent scientific replication",
+      "verification_verdict": "VERIFIED reproduction attestation (11/11). Archival gap: Zenodo hosts attestation+digest only; zip/raw seeds/logs/patch pending upload.",
+      "completeness": "PARTIAL (archival gap documented)"
+    },
+    {
+      "replication_id": "REP-2026-12-11-UNIDENTIFIED-KSR81R",
+      "experiment": "KSR-81R frozen-engine re-run (unsigned)",
+      "original_experiment_reference": "KSR-81R",
+      "date": "2026-12-11",
+      "executor": "Unidentified reviewer",
+      "affiliation": "Unknown",
+      "environment": "Android/Termux (per record)",
+      "code_version": "unknown/not recorded in local summary",
+      "configuration": "40/40 seeds",
+      "original_result": "KSR-81R reported results",
+      "replicated_result": "14/14 primary, 2/2 structural, 15/15 deterministic arms bit-identical",
+      "evidence_paths": [
+        "https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/reported_runs/2026-12-11",
+        "/root/cain42_audit_prep/census/cain42-agi-rsi-evidence-2026-12-14/INDEPENDENT_REPLICATION.md"
+      ],
+      "sha256_or_signature": "unsigned log",
+      "independence_classification": "Reported external re-run; not counted as verified independent",
+      "verification_verdict": "REPORTED (unsigned)",
+      "completeness": "PARTIAL"
+    },
+    {
+      "replication_id": "REV-2026-12-07-AMANDA-OFFLINE-REVIEW",
+      "experiment": "Scoped offline external review (100 repos / 47 deterministic offline checks)",
+      "original_experiment_reference": "CAIN-42 public repositories/evidence (offline scope)",
+      "date": "2026-12-07",
+      "executor": "Amanda (1amanda-ctrl)",
+      "affiliation": "Paid reviewer (independence unverified)",
+      "environment": "Offline review (no live engine execution)",
+      "code_version": "N/A (review scope)",
+      "configuration": "47 deterministic offline checks (per record)",
+      "original_result": "N/A",
+      "replicated_result": "N/A (review/verification, not execution reproduction)",
+      "evidence_paths": [
+        "https://github.com/cainstudio/cain-42-external-review-ledger",
+        "/root/cain42_audit_prep/census/cain42-agi-rsi-evidence-2026-12-14/INDEPENDENT_REPLICATION.md"
+      ],
+      "sha256_or_signature": "Ed25519 signed (per record)",
+      "independence_classification": "Class A/B/C scoped offline external review; not experimental replication; not Class E",
+      "verification_verdict": "SIGNED REVIEW (scoped)",
+      "completeness": "PARTIAL (independence unverified)"
+    }
+  ],
+  "candidate_internal_execution_artifacts": {
+    "omega_seal_replication_named_json_in_hf_space_census": 9,
+    "note": "These are internal governed experiment/seal artifacts with 'replication' in name; they are NOT independent external replications. They may count as repeated/internal experimental executions depending on definition; not enumerated individually in this pass."
+  },
+  "unverified_claims": [
+    {
+      "claim": "User-reported 20+ replications",
+      "status": "UNVERIFIED",
+      "note": "No canonical registry enumerating 20 distinct independent replications found in inspected local files. Many internal execution artifacts exist; category mapping requires evidence-by-evidence audit."
+    },
+    {
+      "claim": "Scan 20 completed",
+      "status": "UNVERIFIED/UNDERWAY",
+      "note": "User reported Scan 20 underway; no local Scan 20 report artifact found."
+    }
+  ],
+  "scan_evidence": {
+    "scan19_reports_found_local": "none",
+    "scan20_reports_found_local": "none",
+    "scan19_followup_commits_found_github": [
+      "cain-42-huggingface-space 0848647",
+      "cain-42-agi-rsi-portal 9b2c730"
+    ],
+    "scan18_latest_signed_verdict": "QUALIFIED (2026-12-30, per local instructions/record)"
+  }
+}
