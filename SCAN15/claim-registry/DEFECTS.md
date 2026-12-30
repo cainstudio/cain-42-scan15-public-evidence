@@ -106,10 +106,25 @@ Verdict **QUALIFIED**, not a PASS. 5 of 7 areas PASS (Scan 19 follow-up, open-co
 | Finding | Weight | Status | What is still true |
 |---|---|---|---|
 | **S20-01** live HF Space `vicentenoriega/CAIN-42` still presents "AGI–RSI superorganism" / "world's largest publisher" / "Supreme RSI … 8-Gen" (S19-02) | medium | **RESOLVED by retiring the Space** | the subpages were corrected and pushed, but the front page was re-written every ~5 minutes by an auto-committer with its own template. The Space was deleted on 30 December 2026 so it no longer serves the overclaiming pages; the corrected pages live in `cain-42-huggingface-space` |
-| **S20-02** stale "latest audit" texts (scoreboard, SCOREBOARD_BY_DIMENSION, lab/repos.json scan15 entry, portal pages, GitHub descriptions) | low | **CORRECTED** | all now name Scan 20 |
-| **S20-03** DEFECTS.md S19-04 "CORRECTED" was only partly true at the locked commits | low | **CORRECTED** | this Scan 20 table records the true state; the scoreboard and map entries above now match |
-| **S20-04** HF README misquoted which Scan 19 areas passed | low | **CORRECTED** | the HF README now lists the five PASS areas correctly (Scan 19 follow-up, open-core tools, evidence repo, main scientific claims, KSR records) |
+| **S20-02** stale "latest audit" texts (scoreboard, SCOREBOARD_BY_DIMENSION, lab/repos.json scan15 entry, portal pages, GitHub descriptions) | low | **PARTLY CORRECTED, THEN CORRECTED AGAIN** | Scan 20 corrected the scoreboard/map/lab/repos.json/HF README but missed 7 portal files, FIRME_AI_REPOSITORY_MAP.md, status/repositories.json and HF index.html (found by Scan 21). Updated to Scan 21 on 2026-12-30. |
+| **S20-03** DEFECTS.md S19-04 "CORRECTED" was only partly true at the locked commits | low | **CORRECTED (with follow-up)** | Scan 20 recorded the truth but left S20-02 overstated; corrected again after Scan 21. |
+| **S20-04** HF README misquoted which Scan 19 areas passed | low | **CORRECTED** | HF README corrected; Scan 21 noted portal pages were still stale (covered under S20-02). |
 | **S20-05** flight-recorder "Tests: 4" committed one second after the lock | info | **CORRECTED** | `9861888` now says 6 |
 | **S20-06, S20-07** visible-whitespace class; drift after the lock | info | DISCLOSED | unchanged |
 
 Open-core test suites now: **367 passed** (proofloop 54, governed-memory 133, quorum-audit 124, falsework 50, flight-recorder 6).
+
+
+## Found by Scan 21 (30 December 2026)
+Verdict **QUALIFIED**, not a PASS. 3 of 7 areas PASS (open-core tools, main scientific claims, KSR records). C1 closed (HF Space retired, cainstudio.online clean). Two blockers: S21-04 (new CI regression) and S21-01/02/03 (stale status texts / DEFECTS inaccuracy).
+
+| Finding | Weight | Status | What is still true |
+|---|---|---|---|
+| **S21-01** DEFECTS.md S20-02 marked CORRECTED but stale texts remained (portal 7 files, FIRME_AI_REPOSITORY_MAP.md, status/repositories.json, HF index.html) | medium | **CORRECTED** | Updated after Scan 21 to name Scan 21; register rows corrected. |
+| **S21-02** cain-42-agi-rsi-portal 7 files + live portal showed Scan 19 with misquote | low | **CORRECTED in repo** | Portal repo updated to Scan 21; live GitHub Pages needs deploy/refresh. |
+| **S21-03** FIRME_AI_REPOSITORY_MAP.md / status/repositories.json named Scan 19; HF index.html named Scan 18 | low | **CORRECTED** | Updated to Scan 21. |
+| **S21-04** class-e-replication-kit/study duplicated inherited-step-size-2026-12-30 causing check_evidence.py exit 1 (CI run 52832496426 failed) | medium | **CORRECTED** | Duplicate study copy removed; kit now references canonical root study; `check_evidence.py .` passes (72 packages, 0 refused). |
+| **S21-05** reconciliation/ not in SCAN15 SHA256SUMS (its own list passes) | info | DISCLOSED | No Class E claim; no nonzero replication-count claim. |
+| **S21-06** carried-over disclosed classes (K-2/K-3, D-3, F-14..F-17 etc.) | info | DISCLOSED | unchanged. |
+
+Open-core test suites: **367 passed** (proofloop 54, governed-memory 133, quorum-audit 124, falsework 50, flight-recorder 6).
