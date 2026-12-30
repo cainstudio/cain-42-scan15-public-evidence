@@ -139,7 +139,7 @@ Verdict **QUALIFIED**, not a PASS. 4 of 7 areas PASS (open-core tools; evidence 
 | **S22-03** several places still named Scan 20 as the latest audit | low | **CORRECTED** | Our own search also found seven front pages and two old audit pages that still described Scan 17. Descriptions and dated pages now point to the audit list instead of naming a scan. |
 | **S22-04** links to a Scan 21 section that did not exist | low | **CORRECTED** | - |
 | **S22-05** this register called S21-01, S21-02 and S21-03 corrected too early | medium | **CORRECTED** | The three rows above say what happened. |
-| **S22-06** seven commits were pushed while the audit was running | medium | OPEN | This can only be shown by an audit during which nothing is pushed. |
+| **S22-06** seven commits were pushed while the audit was running | medium | **CLOSED BY SCAN 23** | Nothing was pushed during Scan 23; all 15 commits were unchanged at every check. |
 | **S22-07** banners on 766 dated pages named an older scan | info | **CORRECTED** | They now point to the audit list. |
 | **S22-08** carried over: F-15; two tests need a program built with gcc; two scripts cannot run as packaged; names with a visible space | info | OPEN, DISCLOSED | unchanged |
 
@@ -150,3 +150,11 @@ Verdict **QUALIFIED**, not a PASS. 4 of 7 areas PASS (open-core tools; evidence 
 | **C-02** cain-42-agi-rsi-portal: registry/SHA256SUMS did not fit registry/CURRENT_STATUS.json, because earlier text changes forgot the list | low | **CORRECTED** | We then tried every checksum list in the 15 repositories. The lists that still do not pass a plain run name files that are not public, or are disclosed as F-15. |
 
 Open-core test suites now: **386 passed** (proofloop 54, governed-memory 133, quorum-audit 143, falsework 50, flight-recorder 6). Scan 22 measured 367, before the 19 new tests in quorum-audit.
+
+## Found by Scan 23 (30 December 2026)
+Verdict **PASS**, 7 of 7 items, for the public-evidence scope. S22-01 to S22-06 are closed. Two notes, neither blocking:
+
+| Finding | Weight | Status | What is still true |
+|---|---|---|---|
+| **S23-01** evolved-search-programs-2026-12-30, candidates.csv, rows p184 and p185: marked refused, although gain and interval meet the acceptance rule in the README | info | **EXPLAINED, README INCOMPLETE** | The recorded reason for both is that the program behaved exactly like its parent on all six probe tasks (BEHAVIORAL_NO_OP). That third condition is missing in the README and in the table. Of 17 candidates that met the two published conditions, 15 were accepted and these two were not. The record is in the private engine, so this cannot be checked from the public files. No published result changes. |
+| **S23-02** cain-42-huggingface-space, static/open-source/SHA256SUMS lists 9 release files that are not stored in the repository | info | DISCLOSED | Unchanged, see C-02. |
