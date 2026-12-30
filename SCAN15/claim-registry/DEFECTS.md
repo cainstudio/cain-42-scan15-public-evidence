@@ -134,7 +134,7 @@ Verdict **QUALIFIED**, not a PASS. 4 of 7 areas PASS (open-core tools; evidence 
 
 | Finding | Weight | Status | What is still true |
 |---|---|---|---|
-| **S22-01** four portal files and the live portal said Scan 21 gave a PASS to 5 of 7 areas; it was 3 of 7 | medium | **CORRECTED** | The text now describes Scan 22. We searched all tracked files of the 15 repositories, not only the lines named. |
+| **S22-01** four portal files and the live portal said Scan 21 gave a PASS to 5 of 7 areas; it was 3 of 7 | medium | **CORRECTED** | The text now describes Scan 22. We searched the text files of all 15 repositories, not only the lines named. |
 | **S22-02** huggingface-space index.html said the same | low | **CORRECTED** | - |
 | **S22-03** several places still named Scan 20 as the latest audit | low | **CORRECTED** | Our own search also found seven front pages and two old audit pages that still described Scan 17. Descriptions and dated pages now point to the audit list instead of naming a scan. |
 | **S22-04** links to a Scan 21 section that did not exist | low | **CORRECTED** | - |
