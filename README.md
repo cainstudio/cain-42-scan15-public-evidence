@@ -1,5 +1,5 @@
 # CAIN-42: audit evidence and defect register
-**Latest audit: [Scan 19](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-19-30-december-2026) (Grokbot, an external AI auditor commissioned by us, 30 December 2026): QUALIFIED. Not a PASS.** 5 of 7 areas got a PASS. Every known defect: [register](SCAN15/claim-registry/DEFECTS.md).
+**Latest audit: [Scan 20](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-20-30-december-2026) (Grokbot, an external AI auditor commissioned by us, 30 December 2026): QUALIFIED. Not a PASS.** 5 of 7 areas got a PASS. Every known defect: [register](SCAN15/claim-registry/DEFECTS.md).
 
 **Result of Scan 15 (Grokbot, a commissioned AI auditor, 28 December 2026): QUALIFIED. Not a PASS.** The auditor reproduced every published number, verifier and test suite in the 15 locked repositories. PASS was withheld because public texts overclaimed, more attacks on the open-core tools worked than we had disclosed, KSR-87 is unsigned, and two of our defect statuses were too positive. Private engines were not tested.
 
