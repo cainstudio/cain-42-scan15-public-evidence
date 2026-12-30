@@ -143,9 +143,10 @@ Verdict **QUALIFIED**, not a PASS. 4 of 7 areas PASS (open-core tools; evidence 
 | **S22-07** banners on 766 dated pages named an older scan | info | **CORRECTED** | They now point to the audit list. |
 | **S22-08** carried over: F-15; two tests need a program built with gcc; two scripts cannot run as packaged; names with a visible space | info | OPEN, DISCLOSED | unchanged |
 
-## Found by us after Scan 21
+## Found by us after Scan 21 and Scan 22
 | Finding | Weight | Status | What is still true |
 |---|---|---|---|
 | **C-01** quorum-audit: one request of about 4,000 characters with `%25` codes nested many times kept the check busy for 25 seconds | low | **REPAIRED** (`f0b8a8e`) | Such a request is now denied at once. The repair after Scan 17 had caused it. |
+| **C-02** cain-42-agi-rsi-portal: registry/SHA256SUMS did not fit registry/CURRENT_STATUS.json, because earlier text changes forgot the list | low | **CORRECTED** | We then tried every checksum list in the 15 repositories. The lists that still do not pass a plain run name files that are not public, or are disclosed as F-15. |
 
 Open-core test suites now: **386 passed** (proofloop 54, governed-memory 133, quorum-audit 143, falsework 50, flight-recorder 6). Scan 22 measured 367, before the 19 new tests in quorum-audit.
