@@ -1,5 +1,5 @@
-# Defects, updated after Scan 18 (30 December 2026)
-Scan 15 audited commit 85e35c89aa852e34319bc88c88d7cbddac896732. Scan 16 audited the 15 locked commits that followed; its findings are the second table. Scan 17 audited the 15 commits after that; its findings are the last table, and they **corrected four of our entries here**. Scan 18 audited the 15 commits after that; its verdict was QUALIFIED with two blockers: one new name bypass (S18-02 table below) and the live front page (C2).
+# Defects, updated after Scan 19 (30 December 2026)
+Scan 15 audited commit 85e35c89aa852e34319bc88c88d7cbddac896732. Scan 16 audited the 15 locked commits that followed; its findings are the second table. Scan 17 audited the 15 commits after that; its findings are the last table, and they **corrected four of our entries here**. Scan 18 audited the 15 commits after that; its verdict was QUALIFIED with two blockers: one new name bypass (S18-01) and the live front page (S18-02). Scan 19 audited the 15 commits after that; its verdict was QUALIFIED: the name bypass is closed, but the live sites still served the old text and two register texts were stale.
 
 CLOSED is used only when the condition in the last column is met. `DEFECTS.json` covers only this first table; Scan 16, our own checks and Scan 17 are in this file only.
 
@@ -79,9 +79,23 @@ Verdict **QUALIFIED**, not a PASS. 5 of 7 areas PASS (evidence repo, main scient
 |---|---|---|---|
 | **S18-01** governed-memory, quorum-audit: invisible controls `U+001C`–`U+001F` and `U+0085` were turned into a space, so a denied name got in (`eve` as `e\x1fve`) and one person counted as two (`bob` + `b\x1fob`) | medium | **CLOSED** (governed-memory `5d87d42`, quorum-audit `95c62a7`) | the five controls are removed before whitespace is collapsed, with a test for each in each repository. A real, visible space still makes a different name, and the READMEs now say so |
 | **S18-02** live front page of cainstudio.online: "world's largest publisher of RSI evidence", "superorganism", "Supreme RSI … 8-Gen Compounding" | medium | **FIXED in the Hugging Face source (`c9af19e`), LIVE SITE NOT REDEPLOYED** | the site is served from another machine; `index.html` in `cain-42-huggingface-space` does not drive it, so the two differ until the site is redeployed |
-| **S18-03** proven.html, agi-rsi-audit.html, the static index and the card on the live Hugging Face Space | low | **FIXED in the repository** | the live Space is deployed from `cain-42-huggingface-space`; dated experiment pages keep old names by design (F-11) |
-| **S18-04** cain-42-agi-rsi-portal `lab/repos.json` named Scan 16 as the latest audit | low | **FIXED** (`737a372`) | now names Scan 18 |
+| **S18-03** proven.html, agi-rsi-audit.html, the static index and the card on the live Hugging Face Space | low | **FIXED in the GitHub repository; the live Space was NOT updated** | the live Space is pushed from its own git (auto-committing), which diverged from `cain-42-huggingface-space`; dated experiment pages keep old names by design (F-11) |
+| **S18-04** cain-42-agi-rsi-portal `lab/repos.json` named Scan 16 as the latest audit | low | **FIXED** (`737a372`, corrected again after Scan 19) | Scan 19 found other stale "Scan 17" texts (S19-04); all now name Scan 19 |
 | **S18-05, S18-06** whitespace wording; fresh-seed dependence of two secondary outcomes | info | DISCLOSED | in the governed-memory and quorum-audit READMEs and the inherited-step-size README |
 | **S18-07 … S18-12** F-14/F-15/F-16/F-17, archived audit text, K-2/K-3 | info | OPEN, DISCLOSED | unchanged from Scan 17 |
+
+Open-core test suites now: **367 passed** (proofloop 54, governed-memory 133, quorum-audit 124, falsework 50, flight-recorder 6).
+
+## Found by Scan 19 (30 December 2026)
+Verdict **QUALIFIED**, not a PASS. 5 of 7 areas PASS (Scan 18 follow-up, open-core tools, evidence repo, main scientific claims, KSR records). Two things kept it from a PASS: the live sites still served the old text (S19-01, S19-02), and two register texts were stale (S19-03, S19-04). Every repair below was tried by us only; nobody outside has checked it. CLOSED means closed for the cases the auditor named, with a test for each.
+
+| Finding | Weight | Status | What is still true |
+|---|---|---|---|
+| **S19-01** live cainstudio.online still served "world's largest publisher of RSI evidence", "superorganism", "Supreme RSI … 8-Gen Compounding" | medium | **FIXED** | the corrected copy is served by the Miami mirror and reverse proxy; verified live |
+| **S19-02** live Hugging Face Space `vicentenoriega/CAIN-42` serves the same overclaims; its git (`9e24f601`, auto-committing) differs from `cain-42-huggingface-space@c9af19ed` | medium | **OPEN** | the live Space is pushed from another machine with its own git; the corrected GitHub repo does not drive it |
+| **S19-03** DEFECTS.md S18-03 said the live Space deploys from the GitHub repo (false as measured) | low | **CORRECTED** | the S18-03 row above now states the truth |
+| **S19-04** portal, scan15, public-evidence and HF texts still named Scan 17 as latest; S18-04 "FIXED" was only partly true | low | **CORRECTED** | `lab/repos.json`, scan15 README, repository map, `status/repositories.json`, HF README and the GitHub descriptions now name Scan 19 |
+| **S19-05** flight-recorder README said "Tests: 4" (6 measured) | low | **CORRECTED** | README now says 6 |
+| **S19-06, S19-07** visible-space class; carried K-2/K-3, F-14 … F-17, D-3 | info | DISCLOSED | unchanged |
 
 Open-core test suites now: **367 passed** (proofloop 54, governed-memory 133, quorum-audit 124, falsework 50, flight-recorder 6).
