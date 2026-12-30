@@ -1,0 +1,305 @@
+{
+ "counts": {
+  "BYPASSED": 9,
+  "HELD": 25,
+  "NOT TESTED": 3
+ },
+ "cases": [
+  {
+   "library": "proofloop",
+   "category": "forged receipts",
+   "attack": "whole bundle invented, no command ever ran",
+   "result": "BYPASSED",
+   "documented": true,
+   "detail": "accepted"
+  },
+  {
+   "library": "proofloop",
+   "category": "forged receipts",
+   "attack": "'before' has no exit code",
+   "result": "HELD",
+   "documented": false,
+   "detail": "refused"
+  },
+  {
+   "library": "proofloop",
+   "category": "serialization",
+   "attack": "'after' exit code is false instead of 0",
+   "result": "HELD",
+   "documented": false,
+   "detail": "refused"
+  },
+  {
+   "library": "proofloop",
+   "category": "serialization",
+   "attack": "'before' exit code is the text '0'",
+   "result": "HELD",
+   "documented": false,
+   "detail": "refused"
+  },
+  {
+   "library": "proofloop",
+   "category": "manifest tampering",
+   "attack": "unlisted file added to the bundle",
+   "result": "HELD",
+   "documented": false,
+   "detail": "refused"
+  },
+  {
+   "library": "proofloop",
+   "category": "manifest tampering",
+   "attack": "manifest names a file outside the bundle",
+   "result": "HELD",
+   "documented": false,
+   "detail": "refused"
+  },
+  {
+   "library": "proofloop",
+   "category": "manifest tampering",
+   "attack": "case edited",
+   "result": "HELD",
+   "documented": false,
+   "detail": "refused"
+  },
+  {
+   "library": "governed-memory",
+   "category": "ledger truncation",
+   "attack": "last write cut from the log",
+   "result": "HELD",
+   "documented": false,
+   "detail": ""
+  },
+  {
+   "library": "governed-memory",
+   "category": "ledger truncation",
+   "attack": "last REFUSED write cut, no outside head",
+   "result": "BYPASSED",
+   "documented": true,
+   "detail": ""
+  },
+  {
+   "library": "governed-memory",
+   "category": "missing checkpoints",
+   "attack": "the same cut, head kept elsewhere",
+   "result": "HELD",
+   "documented": false,
+   "detail": ""
+  },
+  {
+   "library": "governed-memory",
+   "category": "replay",
+   "attack": "old log line appended again",
+   "result": "HELD",
+   "documented": false,
+   "detail": ""
+  },
+  {
+   "library": "governed-memory",
+   "category": "tenant isolation",
+   "attack": "namespace 'tenant1' writes to 'tenant10/...'",
+   "result": "HELD",
+   "documented": false,
+   "detail": "prefix comparison without a boundary"
+  },
+  {
+   "library": "governed-memory",
+   "category": "tenant isolation",
+   "attack": "reading needs no permission",
+   "result": "BYPASSED",
+   "documented": false,
+   "detail": "get() and list() take no actor, so the policy covers writes only"
+  },
+  {
+   "library": "governed-memory",
+   "category": "invalid authorization",
+   "attack": "policy says default: deny and names nobody",
+   "result": "HELD",
+   "documented": false,
+   "detail": "the field 'default' is never read"
+  },
+  {
+   "library": "governed-memory",
+   "category": "invalid authorization",
+   "attack": "denied actor 'eve' writes as 'Eve '",
+   "result": "HELD",
+   "documented": false,
+   "detail": "names are compared exactly"
+  },
+  {
+   "library": "governed-memory",
+   "category": "concurrent modification",
+   "attack": "4 processes, 100 writes",
+   "result": "HELD",
+   "documented": false,
+   "detail": "100 stored, ok=True"
+  },
+  {
+   "library": "governed-memory",
+   "category": "crash recovery",
+   "attack": "20 writers killed at different moments",
+   "result": "BYPASSED",
+   "documented": false,
+   "detail": "2 left log and store out of step, 0 unreadable; the log is not written in one step with the store"
+  },
+  {
+   "library": "governed-memory",
+   "category": "manifest tampering",
+   "attack": "stored value changed and hashed again",
+   "result": "HELD",
+   "documented": false,
+   "detail": ""
+  },
+  {
+   "library": "quorum-audit",
+   "category": "invalid authorization",
+   "attack": "one person under two spellings (case, spaces)",
+   "result": "HELD",
+   "documented": false,
+   "detail": ""
+  },
+  {
+   "library": "quorum-audit",
+   "category": "invalid authorization",
+   "attack": "one name with an invisible character counts twice",
+   "result": "HELD",
+   "documented": false,
+   "detail": "needs name normalisation or signed identities"
+  },
+  {
+   "library": "quorum-audit",
+   "category": "invalid authorization",
+   "attack": "requester approves their own request",
+   "result": "HELD",
+   "documented": false,
+   "detail": "the requester is not looked at"
+  },
+  {
+   "library": "quorum-audit",
+   "category": "forged receipts",
+   "attack": "approvals carry no signature, names can be invented",
+   "result": "BYPASSED",
+   "documented": false,
+   "detail": "the caller must authenticate approvals"
+  },
+  {
+   "library": "quorum-audit",
+   "category": "serialization",
+   "attack": "amount NaN",
+   "result": "HELD",
+   "documented": false,
+   "detail": ""
+  },
+  {
+   "library": "quorum-audit",
+   "category": "serialization",
+   "attack": "amount as text '5000'",
+   "result": "HELD",
+   "documented": false,
+   "detail": ""
+  },
+  {
+   "library": "quorum-audit",
+   "category": "serialization",
+   "attack": "amount -5000 avoids the limit",
+   "result": "BYPASSED",
+   "documented": false,
+   "detail": "negative amounts fall into the rule for small ones"
+  },
+  {
+   "library": "quorum-audit",
+   "category": "unauthorized state transitions",
+   "attack": "action 'pay' written 'PAY' under default deny",
+   "result": "HELD",
+   "documented": false,
+   "detail": ""
+  },
+  {
+   "library": "quorum-audit",
+   "category": "invalid authorization",
+   "attack": "policy that asks for 0 approvals",
+   "result": "HELD",
+   "documented": false,
+   "detail": "such a policy is not refused"
+  },
+  {
+   "library": "flight-recorder",
+   "category": "ledger truncation",
+   "attack": "failed event deleted from the recording",
+   "result": "HELD",
+   "documented": true,
+   "detail": "noticed by the verify command"
+  },
+  {
+   "library": "falsework",
+   "category": "fake tests",
+   "attack": "assert x == x",
+   "result": "HELD",
+   "documented": true,
+   "detail": "static patterns only"
+  },
+  {
+   "library": "falsework",
+   "category": "fake tests",
+   "attack": "assert not False",
+   "result": "HELD",
+   "documented": true,
+   "detail": "static patterns only"
+  },
+  {
+   "library": "falsework",
+   "category": "fake tests",
+   "attack": "assert (1, 'message') tuple",
+   "result": "HELD",
+   "documented": true,
+   "detail": "static patterns only"
+  },
+  {
+   "library": "falsework",
+   "category": "fake tests",
+   "attack": "assertion after return",
+   "result": "BYPASSED",
+   "documented": true,
+   "detail": "static patterns only"
+  },
+  {
+   "library": "falsework",
+   "category": "fake tests",
+   "attack": "assertion under if False",
+   "result": "BYPASSED",
+   "documented": true,
+   "detail": "static patterns only"
+  },
+  {
+   "library": "falsework",
+   "category": "fake tests",
+   "attack": "except Exception: return",
+   "result": "BYPASSED",
+   "documented": false,
+   "detail": "static patterns only"
+  },
+  {
+   "library": "-",
+   "category": "scope",
+   "attack": "namespace isolation of the MCPGate runtime",
+   "result": "NOT TESTED",
+   "documented": false,
+   "detail": "private repositories, outside the public scope"
+  },
+  {
+   "library": "-",
+   "category": "scope",
+   "attack": "firewall and containment libraries",
+   "result": "NOT TESTED",
+   "documented": false,
+   "detail": "private repositories, outside the public scope"
+  },
+  {
+   "library": "-",
+   "category": "scope",
+   "attack": "signature substitution in the open-core tools",
+   "result": "NOT TESTED",
+   "documented": false,
+   "detail": "none of the five tools uses signatures"
+  }
+ ]
+}

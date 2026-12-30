@@ -1,7 +1,7 @@
 # Defects, updated after Scan 17 (30 December 2026)
 Scan 15 audited commit 85e35c89aa852e34319bc88c88d7cbddac896732. Scan 16 audited the 15 locked commits that followed; its findings are the second table. Scan 17 audited the 15 commits after that; its findings are the last table, and they **corrected four of our entries here**.
 
-CLOSED is used only when the condition in the last column is met.
+CLOSED is used only when the condition in the last column is met. `DEFECTS.json` covers only this first table; Scan 16, our own checks and Scan 17 are in this file only.
 
 | Defect | Status | Tests | Limits | Closes when |
 |---|---|---|---|---|
@@ -47,18 +47,27 @@ Our own 34 attacks: **11 bypassed, 23 held, 3 not tested.** The same count as be
 | **P-3** the front page here said the study re-runs were still running | FIXED | two had finished, one was interrupted; see PHASE-3 | improver-lines has not been run again in full by us |
 
 ## Found by Scan 17 (30 December 2026)
-Verdict QUALIFIED, not a PASS. 19 findings, 3 medium. "Seen by us" means that we repeated it ourselves.
+Verdict QUALIFIED, not a PASS. 19 findings, 3 medium. State before Scan 18. Every repair was tried by us only; nobody outside has checked it. CLOSED means closed for the cases the auditor named, with a test for each.
 
-| Finding | Weight | Status | Seen by us |
+| Finding | Weight | Status | What is still true |
 |---|---|---|---|
-| **F-01** proofloop: a command that never ran can still count as a reproduced failure (O-6) | medium | OPEN | yes |
-| **F-02** governed-memory, quorum-audit: accented look-alike names count as other names, although the READMEs say accents are removed | medium | OPEN | yes |
-| **F-03, F-04, F-05** key and resource spellings, linked folders (O-3, O-5, O-7): still open, and not in the READMEs | low | OPEN | F-03 yes |
-| **F-06** falsework: misses some comparisons of two constants | low | OPEN | yes |
-| **F-07, F-08** wrong entries in this register | low | CORRECTED here | yes |
-| **F-09** repository map and list named Scan 15 as the latest audit | low | CORRECTED | yes |
-| **F-10** the live front page of cainstudio.online claims too much and differs from the audited file | medium | OPEN | yes, in part: superorganism wording |
-| **F-11** old "superorganism" titles on dated pages | low | OPEN, disclosed | no |
-| **F-12** outdated test counts in four READMEs (they are 36, 60, 52 and 27) | low | OPEN | yes |
-| **F-13 to F-17, F-19** notes without effect on the results | info | disclosed or open | no |
-| **F-18** outdated GitHub description of this repository | low | see the repository page | yes |
+| **F-01** proofloop: a command that never ran counts as a reproduced failure (O-6) | medium | **PARTLY REPAIRED** (3756df14) | `sh MISSING.sh`, a missing pytest file and a failed `cd` are refused. A missing script whose error is hidden behind another command, such as `true; sh MISSING.sh 2>/dev/null`, still gives PROVED; the README says so |
+| **F-02** governed-memory, quorum-audit: accented look-alike names | medium | CLOSED (3a99e666, 928fbfbc) | José and Jose are now one name. `b0b`, `a1ice` and letters outside the tables still pass; in both READMEs |
+| **F-03** governed-memory: key spellings (O-3) | low | CLOSED for the two keys named | three other spellings are still accepted; in the README |
+| **F-04** quorum-audit: resource spellings (O-5) | low | CLOSED for the five named | `file:///vault/x`, `vault:x` and other words for an action are different things to it; in the README. A request with a missing resource or a wildcard is now refused when a rule other than an allow rule could apply |
+| **F-05** proofloop: linked folder in a bundle (O-7) | low | CLOSED, both verifiers | - |
+| **F-06** falsework: comparisons of constants | low | CLOSED (cc883fbe) | arithmetic, f-strings and calls are still missed; in the README |
+| **F-07, F-08** wrong entries in this register | low | CORRECTED | O-6, O-3/O-5/O-7, PHASE-4 and P-2 |
+| **F-09** repository map and list named Scan 15 as the latest audit | low | CORRECTED | - |
+| **F-10** live front page of cainstudio.online: "world's largest publisher of RSI evidence" and "AGI-RSI superorganism" | medium | **OPEN** | the site is served from another machine. `index.html` in cain-42-huggingface-space was empty at the audited commit and is now a short page; the live site is not built from it, so the two will differ |
+| **F-11** old "superorganism" titles on dated pages | low | CORRECTED in the repositories; **OPEN** on the live Hugging Face pages | 770 pages changed and marked. JSON snapshots, PDFs and names of old experiments keep their wording |
+| **F-12** test counts in four READMEs | low | CORRECTED | 54, 116, 107 and 50, measured |
+| **F-13** "working at our request" | info | CORRECTED in current texts | dated audit pages and one archived page keep it |
+| **F-14** the archive comparison cannot be made again from the files here | info | **OPEN** | the rows of the second archive run are not included |
+| **F-15** three frozen lists fail a plain checksum run | info | OPEN, DISCLOSED | the lists name files that are not public |
+| **F-16** attack suite: README says root is needed, `unshare -r -n` works too | info | **OPEN** | README not changed |
+| **F-17** five generations: the frozen program crashes on one kind of task | info | OPEN, DISCLOSED | the repaired exam program is public; see its DEVIATION.md |
+| **F-18** outdated GitHub description of this repository | low | CORRECTED | - |
+| **F-19** K-2 and K-3 | info | OPEN, DISCLOSED | see above |
+
+Open-core test suites now: 333 passed (proofloop 54, governed-memory 116, quorum-audit 107, falsework 50, flight-recorder 6). Our own 34 attacks: 9 work, 25 are held ([results](../../SCAN18/OPEN_CORE_ATTACK_RESULTS.json)). Counts further up are those of their own date.
