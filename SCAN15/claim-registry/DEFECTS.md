@@ -92,7 +92,7 @@ Verdict **QUALIFIED**, not a PASS. 5 of 7 areas PASS (Scan 18 follow-up, open-co
 | Finding | Weight | Status | What is still true |
 |---|---|---|---|
 | **S19-01** live cainstudio.online still served "world's largest publisher of RSI evidence", "superorganism", "Supreme RSI … 8-Gen Compounding" | medium | **FIXED** | the corrected copy is served by the Miami mirror and reverse proxy; verified live |
-| **S19-02** live Hugging Face Space `vicentenoriega/CAIN-42` serves the same overclaims; its git (`9e24f601`, auto-committing) differs from `cain-42-huggingface-space@c9af19ed` | medium | **OPEN** | the live Space is pushed from another machine with its own git; the corrected GitHub repo does not drive it |
+| **S19-02** live Hugging Face Space `vicentenoriega/CAIN-42` serves the same overclaims; its git (`9e24f601`, auto-committing) differs from `cain-42-huggingface-space@c9af19ed` | medium | **RESOLVED by retiring the Space** (see S20-01) | the live Space was pushed from another machine with its own git; the Space was deleted on 30 December 2026 |
 | **S19-03** DEFECTS.md S18-03 said the live Space deploys from the GitHub repo (false as measured) | low | **CORRECTED** | the S18-03 row above now states the truth |
 | **S19-04** portal, scan15, public-evidence and HF texts still named Scan 17 as latest; S18-04 "FIXED" was only partly true | low | **CORRECTED** | `lab/repos.json`, scan15 README, repository map, `status/repositories.json`, HF README and the GitHub descriptions now name Scan 19 |
 | **S19-05** flight-recorder README said "Tests: 4" (6 measured) | low | **CORRECTED** | README now says 6 |
