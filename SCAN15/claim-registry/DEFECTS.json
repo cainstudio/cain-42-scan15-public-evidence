@@ -33,7 +33,7 @@
   "remediation": "requirements written: independence/REQUIREMENTS.md",
   "tests": "none possible here",
   "commit": null,
-  "limits": "signed checks: 3 (Amanda, paid; Darla Brown; Grokbot, at our request); independent external replications: 0",
+  "limits": "signed checks: 3 (Amanda, paid; Darla Brown; Grokbot, commissioned by us); independent external replications: 0",
   "independent": "none",
   "status": "OPEN",
   "closes_when": "an outside party meets the requirements"

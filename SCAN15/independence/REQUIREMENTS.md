@@ -10,6 +10,6 @@ All of these must hold, with a document for each:
 6. **Ties:** payment, shared work, shared code and any help from us are stated. Payment does not rule a replication out, hiding it does.
 7. **Publication:** by them, in their own place or with their own signature. The key must reach readers by a way we do not control.
 
-A result against us counts exactly like one in our favour. An AI auditor working at our request is an audit, not a replication.
+A result against us counts exactly like one in our favour. An AI auditor commissioned by us is an audit, not a replication.
 
 **Good first target:** the feedback study in `cain-42-public-evidence`. It is fully open and needs about 90 minutes of processor time. Write your own version from `PLAN.md` and `README.md`, choose your own seeds, and compare the signs and intervals of F1 to F5.
