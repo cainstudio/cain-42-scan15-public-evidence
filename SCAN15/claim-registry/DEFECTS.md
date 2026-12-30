@@ -1,4 +1,4 @@
-# Defects, updated after Scan 16
+# Defects, updated before Scan 17 (30 December 2026)
 Scan 15 audited commit 85e35c89aa852e34319bc88c88d7cbddac896732. Scan 16 audited the 15 locked commits that followed; its findings are the second table.
 
 CLOSED is used only when the condition in the last column is met.
@@ -10,7 +10,7 @@ CLOSED is used only when the condition in the last column is met.
 | **D-05** independence of replication is self-declared | OPEN | none possible here | signed checks: 3 (Amanda, paid; Darla Brown; Grokbot, at our request); independent external replications: 0 | an outside party meets the requirements |
 | **D-07** Scan 14 attestation not checked by CAIN | UNVERIFIED | signatures of the verdict and of the manifest VALID (2 of 4), 2 not confirmed; 65 entries listed, 5 files matched, 60 not supplied; archive NOT CHECKED | needs CAIN42_Scan14_Evidence_Attestation.tar.gz | the archive passes the checker |
 | **S15-01** the verifiers inside all seven KSR records accept altered files when the hash list is rewritten | CLOSED | 65 of 65 cases as expected | the old verifiers stay weak, they are part of the sealed records | published |
-| **PHASE-3** reproduce the four open studies | INCOMPLETE | published analyses byte-identical 4 of 4; 19 of 19 planned results recomputed with separate code; full re-runs: {'feedback': 'BYTE_IDENTICAL', 'archive': 'UNFINISHED', 'scaling': 'NOT_RUN', 'improver-lines': 'NOT_RUN'} | our code, our tasks, our machine | all four full re-runs are finished and compared |
+| **PHASE-3** reproduce the four open studies | INCOMPLETE | published analyses byte-identical 4 of 4; 19 of 19 planned results recomputed with separate code; full re-runs: feedback BYTE_IDENTICAL; archive and scaling identical in every row except timing; improver-lines UNFINISHED (interrupted on 29 December, no output kept) | our code, our tasks, our machine | all four full re-runs are finished and compared |
 | **PHASE-4** open-core and attack tests | PARTIALLY REMEDIATED | suites now 133 of 133 (18+32+31+7+2 = 90 at the locked commits); attack suite 37 of 37 with a working network outside the sandbox; new attacks that got through: 24 before, 11 after repair, of 34 | 11 attacks still work; private components NOT TESTED | the attacks that still work are closed |
 
 ## Found by Scan 16 (28 December 2026)
@@ -33,8 +33,15 @@ Verdict QUALIFIED, not a PASS. Every finding below is listed whether or not we c
 | **S-2** the agi-rsi-portal description and two "Superseded" banners named Scan 14 as the latest audit | FIXED | all three now name Scan 16 | — |
 | **S-3** the public-evidence README had no Scan 15 section | FIXED | Scan 15 and Scan 16 sections added | — |
 | **S-4** the external-review-ledger homepage link returned 404 | FIXED | pointed at the live ledger | — |
-| **S-5** "engaged and paid at our request" and "working at our request" disagreed | FIXED | one wording everywhere: "commissioned by us" | we have not established that Grokbot was paid, so we no longer say so. Amanda's review was paid; that is stated where it belongs |
+| **S-5** "engaged and paid at our request" and "working at our request" disagreed | FIXED LATE | after Scan 16 we wrote here "one wording everywhere". **That was false:** 6 of the locked repositories still said "working at our request". Found by our own check on 30 December 2026 and changed there to "commissioned by us" | dated pages, and `cain-42-public-evidence` in three places, still say "at our request" or "at CAIN's request". We have not established that Grokbot was paid, so we do not say so. Amanda's review was paid; that is stated where it belongs |
 | **S-6** REQUIREMENTS.md said Grokbot "repeated one study" | FIXED | it re-ran all four open studies with fresh seeds across Scans 14 to 16, on our code and our tasks | this is a controlled re-run, not an independent replication. That count stays **0** |
 
 ### Attack suite after these repairs
 Our own 34 attacks: **11 bypassed, 23 held, 3 not tested.** The same count as before the repairs, because the repairs closed attacks the auditor found, not ones in our own suite. **All 11 are now described in the READMEs; before Scan 16, five were not.** The earlier line "PHASE-4: 11 attacks still work" understated the position, because it did not count what Scan 16 found on top. Open-core test suites: 181 passed (was 133).
+
+## Found by our own check before Scan 17 (30 December 2026)
+| Defect | Status | What was done | What is still true |
+|---|---|---|---|
+| **P-1** `SCAN15/manifests/SHA256SUMS` in this repository did not match two files (this register and `REQUIREMENTS.md`) since 28 December | FIXED | both files were edited after Scan 16 without renewing the list. Renewed | the list has no signature: it shows accidental changes, not deliberate ones |
+| **P-2** seven front pages, the portal's status pages and its status file named Scan 15 as the latest audit | FIXED | they now name Scan 16 and say "not a PASS" | the list of pages was found by text search in the 15 repositories only |
+| **P-3** the front page here said the study re-runs were still running | FIXED | two had finished, one was interrupted; see PHASE-3 | improver-lines has not been run again in full by us |

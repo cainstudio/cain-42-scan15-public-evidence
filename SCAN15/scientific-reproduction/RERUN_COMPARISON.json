@@ -12,7 +12,7 @@
   }
  },
  "archive": {
-  "status": "UNFINISHED",
+  "status": "NUMERICALLY_EQUIVALENT",
   "files": {
    "improvers.json": {
     "published": 1,
@@ -23,10 +23,10 @@
    },
    "rows.jsonl": {
     "published": 1600,
-    "rerun": 797,
-    "equal_except_timing": 797,
-    "status": "FAILED",
-    "exact_except_timing": false
+    "rerun": 1600,
+    "equal_except_timing": 1600,
+    "status": "NUMERICALLY_EQUIVALENT",
+    "exact_except_timing": true
    },
    "archives.jsonl": {
     "published": 24,
@@ -38,15 +38,19 @@
   }
  },
  "scaling": {
-  "status": "NOT_RUN",
+  "status": "NUMERICALLY_EQUIVALENT",
   "files": {
    "rows.jsonl": {
-    "status": "NOT_RUN"
+    "published": 1520,
+    "rerun": 1520,
+    "equal_except_timing": 1520,
+    "status": "NUMERICALLY_EQUIVALENT",
+    "exact_except_timing": true
    }
   }
  },
  "improver-lines": {
-  "status": "NOT_RUN",
+  "status": "UNFINISHED",
   "files": {
    "line_00.json": {
     "status": "NOT_RUN"

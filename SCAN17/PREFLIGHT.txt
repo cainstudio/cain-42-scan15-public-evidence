@@ -1,0 +1,27 @@
+CAIN's own checks before Scan 17, 30 December 2026. Not an audit.
+cain-42-public-evidence 901a3d5 evidence: exit 0 | 72 packages, 0 refused
+cain-42-public-evidence 901a3d5 check: exit 0 | All published numbers follow from the tables.
+cain-42-public-evidence 901a3d5 gens: exit 0 | OK
+cain-42-public-evidence 901a3d5 build: exit 0 | status pages, claims and links: no problem found
+cain-42-public-evidence 901a3d5 score: exit 0 | 
+cain-42-public-evidence 901a3d5 tbuild: exit 0 | OK
+cain-42-public-evidence 901a3d5 tevid: exit 0 | OK
+cain42-proofloop 287bebf: 36 passed in 4.42s
+cain42-governed-memory c3d6845: 60 passed in 3.22s
+cain42-quorum-audit 0936fd2: 52 passed in 0.73s
+cain42-falsework c4db6ec: 27 passed in 0.88s
+cain42-flight-recorder 136cade: 6 passed in 0.21s
+cain42-governance-attack-suite: exit 0, passed 37, failed 0
+cain42-rsi-portal record/verify_all.py:
+PASS       ksr83           22/22 checks passed
+PASS       ksr84           19/19 checks passed
+PASS       ksr85           18/18 checks passed
+PASS       ksr86           18/18 checks passed
+INCOMPLETE ksr87           12/12 checks passed
+PASS       ksr87-complete  17/17 checks passed
+PASS       ksr88           9/9 checks passed
+record/test_verify_all.py: 65 of 65 cases as expected
+cain-42-external-review-ledger verify_ledger.py: exit 0 | CONSISTENT
+cain-42-external-review-ledger verify_packaging.py: exit 0 | PASS
+cain-42-changelogs verify_packaging.py: exit 0 | PASS
+cain-42-huggingface-space verify_packaging.py: exit 0 | PASS

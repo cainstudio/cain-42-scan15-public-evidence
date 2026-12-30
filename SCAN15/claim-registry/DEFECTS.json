@@ -70,7 +70,7 @@
   "evidence": "scientific-reproduction",
   "root_cause": null,
   "remediation": null,
-  "tests": "published analyses byte-identical 4 of 4; 19 of 19 planned results recomputed with separate code; full re-runs: {'feedback': 'BYTE_IDENTICAL', 'archive': 'UNFINISHED', 'scaling': 'NOT_RUN', 'improver-lines': 'NOT_RUN'}",
+  "tests": "published analyses byte-identical 4 of 4; 19 of 19 planned results recomputed with separate code; full re-runs: feedback BYTE_IDENTICAL; archive and scaling identical in every row except timing; improver-lines UNFINISHED (interrupted on 29 December, no output kept)",
   "commit": "e86220c1a18b469f471a32c7c2b40fe0bd6651ae",
   "limits": "our code, our tasks, our machine",
   "independent": "Scan 15 recomputed all four with its own code and repeated two with new seeds. One remark stays open: improver-lines analyse.py rewrites a listed file, and another scipy version changes its last digits. The file is frozen, so work on a copy",
