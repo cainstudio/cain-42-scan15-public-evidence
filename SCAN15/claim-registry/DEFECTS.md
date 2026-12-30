@@ -1,5 +1,5 @@
-# Defects, updated after Scan 17 (30 December 2026)
-Scan 15 audited commit 85e35c89aa852e34319bc88c88d7cbddac896732. Scan 16 audited the 15 locked commits that followed; its findings are the second table. Scan 17 audited the 15 commits after that; its findings are the last table, and they **corrected four of our entries here**.
+# Defects, updated after Scan 18 (30 December 2026)
+Scan 15 audited commit 85e35c89aa852e34319bc88c88d7cbddac896732. Scan 16 audited the 15 locked commits that followed; its findings are the second table. Scan 17 audited the 15 commits after that; its findings are the last table, and they **corrected four of our entries here**. Scan 18 audited the 15 commits after that; its verdict was QUALIFIED with two blockers: one new name bypass (S18-02 table below) and the live front page (C2).
 
 CLOSED is used only when the condition in the last column is met. `DEFECTS.json` covers only this first table; Scan 16, our own checks and Scan 17 are in this file only.
 
@@ -71,3 +71,17 @@ Verdict QUALIFIED, not a PASS. 19 findings, 3 medium. State before Scan 18. Ever
 | **F-19** K-2 and K-3 | info | OPEN, DISCLOSED | see above |
 
 Open-core test suites now: 333 passed (proofloop 54, governed-memory 116, quorum-audit 107, falsework 50, flight-recorder 6). Our own 34 attacks: 9 work, 25 are held ([results](../../SCAN18/OPEN_CORE_ATTACK_RESULTS.json)). Counts further up are those of their own date.
+
+## Found by Scan 18 (30 December 2026)
+Verdict **QUALIFIED**, not a PASS. 5 of 7 areas PASS (evidence repo, main scientific claims, KSR records, study re-runs, Scan 17 follow-up). Two blockers kept it from a PASS: one new undisclosed name bypass (S18-01) and the live front page (S18-02). Every repair below was tried by us only; nobody outside has checked it. CLOSED means closed for the cases the auditor named, with a test for each.
+
+| Finding | Weight | Status | What is still true |
+|---|---|---|---|
+| **S18-01** governed-memory, quorum-audit: invisible controls `U+001C`–`U+001F` and `U+0085` were turned into a space, so a denied name got in (`eve` as `e\x1fve`) and one person counted as two (`bob` + `b\x1fob`) | medium | **CLOSED** (governed-memory `5d87d42`, quorum-audit `95c62a7`) | the five controls are removed before whitespace is collapsed, with a test for each in each repository. A real, visible space still makes a different name, and the READMEs now say so |
+| **S18-02** live front page of cainstudio.online: "world's largest publisher of RSI evidence", "superorganism", "Supreme RSI … 8-Gen Compounding" | medium | **FIXED in the Hugging Face source (`c9af19e`), LIVE SITE NOT REDEPLOYED** | the site is served from another machine; `index.html` in `cain-42-huggingface-space` does not drive it, so the two differ until the site is redeployed |
+| **S18-03** proven.html, agi-rsi-audit.html, the static index and the card on the live Hugging Face Space | low | **FIXED in the repository** | the live Space is deployed from `cain-42-huggingface-space`; dated experiment pages keep old names by design (F-11) |
+| **S18-04** cain-42-agi-rsi-portal `lab/repos.json` named Scan 16 as the latest audit | low | **FIXED** (`737a372`) | now names Scan 18 |
+| **S18-05, S18-06** whitespace wording; fresh-seed dependence of two secondary outcomes | info | DISCLOSED | in the governed-memory and quorum-audit READMEs and the inherited-step-size README |
+| **S18-07 … S18-12** F-14/F-15/F-16/F-17, archived audit text, K-2/K-3 | info | OPEN, DISCLOSED | unchanged from Scan 17 |
+
+Open-core test suites now: **367 passed** (proofloop 54, governed-memory 133, quorum-audit 124, falsework 50, flight-recorder 6).
