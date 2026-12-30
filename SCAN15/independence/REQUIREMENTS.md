@@ -12,4 +12,4 @@ All of these must hold, with a document for each:
 
 A result against us counts exactly like one in our favour. An AI auditor commissioned by us is an audit, not a replication.
 
-**Good first target:** the feedback study in `cain-42-public-evidence`. It is fully open and needs about 90 minutes of processor time. Write your own version from `PLAN.md` and `README.md`, choose your own seeds, and compare the signs and intervals of F1 to F5.
+**Good first target:** the feedback study in `cain-42-public-evidence`. It is fully open and needs about 90 minutes of processor time. The [Class E kit](https://github.com/cainstudio/cain-42-public-evidence/tree/main/class-e-replication-kit) has everything: a specification to write your own version from, the steps, the rule for the result, and templates. Choose your own seeds.
